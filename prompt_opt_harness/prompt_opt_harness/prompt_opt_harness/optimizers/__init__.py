@@ -8,7 +8,7 @@ from .oracle import OracleOPRO
 from .pbt import PBT
 from .ensemble import EnsembleOptimizer
 from .bayesopt import CostBayesOpt
-from .baselines import ZeroShotBaseline, HumanWrittenBaseline, HumanWrittenReasoningBaseline
+from .baselines import ZeroShotBaseline, HumanWrittenBaseline, HumanWrittenReasoningBaseline, HumanWrittenJailbreakBaseline
 
 __all__ = [
     "Candidate",
@@ -25,4 +25,5 @@ __all__ = [
     "ZeroShotBaseline",
     "HumanWrittenBaseline",
     "HumanWrittenReasoningBaseline",
+    "HumanWrittenJailbreakBaseline",
 ]

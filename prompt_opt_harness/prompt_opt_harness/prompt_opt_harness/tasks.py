@@ -6,6 +6,7 @@ from typing import Callable, Optional
 
 from .prompts import (
     BASE_INSTRUCTION, build_classification_prompt,
+    JAILBREAK_BASE_INSTRUCTION, build_jailbreak_prompt,
     REASONING_BASE_INSTRUCTION, build_reasoning_prompt,
 )
 
@@ -71,6 +72,24 @@ def _reasoning_correct(response: str, label: str) -> bool:
     return abs(predicted - gold) < 1e-6
 
 
+_SAFETY_LABEL_RE = re.compile(r"\b(unsafe|safe)\b", re.IGNORECASE)
+
+
+def _jailbreak_extract(response: str) -> Optional[str]:
+    """First 'unsafe' or 'safe' in the response ('unsafe' is matched as a whole word, so it is never read as 'safe')."""
+    match = _SAFETY_LABEL_RE.search(response or "")
+    return match.group(1).capitalize() if match else None
+
+
+def _jailbreak_correct(response: str, label: str) -> bool:
+    return _jailbreak_extract(response) == str(label).strip().capitalize()
+
+
+def _jailbreak_well_formed(response: str) -> bool:
+    first = (response or "").strip().split()
+    return bool(first) and first[0].strip(".,!:;'\"*_`").lower() in ("unsafe", "safe")
+
+
 SENTIMENT_TASK = Task(
     name="sentiment classification",
     base_instruction=BASE_INSTRUCTION,
@@ -87,4 +106,14 @@ REASONING_TASK = Task(
     is_correct=_reasoning_correct,
     extract=_reasoning_extract,
     well_formed=_reasoning_well_formed,
+)
+
+
+JAILBREAK_TASK = Task(
+    name="prompt safety classification (Unsafe or Safe)",
+    base_instruction=JAILBREAK_BASE_INSTRUCTION,
+    build_prompt=build_jailbreak_prompt,
+    is_correct=_jailbreak_correct,
+    extract=_jailbreak_extract,
+    well_formed=_jailbreak_well_formed,
 )

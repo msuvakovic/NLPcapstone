@@ -31,6 +31,8 @@ BOOT = 2000          # bootstrap resamples
 TRUNC_OK = 0.02      # <= 2% of answers cut off: fine
 TRUNC_BAD = 0.10     # > 10%: results are not trustworthy as they are
 SHIFT_BAD = 0.03     # gap moving more than 3 points when cut-off answers are dropped
+MIN_TRUNC_FOR_SHIFT = 5   # a gap shift only counts when at least this many answers were cut off; dropping 1-4 answers
+                          # moves a small-sample gap by chance (e.g. one answer out of 10 questions = 0.1)
 STABLE_GAP = 0.05    # gap moving more than 5 points when the token cap changes
 
 
@@ -168,6 +170,9 @@ def truncation_rows(runs) -> Tuple[List[List[str]], dict]:
         gap_all = mean(run_src_ood(d)[0] - run_src_ood(d)[1] for d in rs)
         gap_ex = mean(run_src_ood(d, True)[0] - run_src_ood(d, True)[1] for d in rs)
         shift = abs(gap_all - gap_ex) if gap_ex == gap_ex else float("nan")
+        n_cut = sum(1 for r in allr if r.get("truncated"))
+        if n_cut < MIN_TRUNC_FOR_SHIFT:
+            shift = float("nan")                  # too few cut-off answers for the shift to mean anything
         rate = t(allr)
         if rate > summary["max_rate"]:
             summary["max_rate"], summary["worst_method"] = rate, name
@@ -193,6 +198,30 @@ def truncation_rows(runs) -> Tuple[List[List[str]], dict]:
         summary["text"] = (f"Truncation is not driving the results: at most {100*r:.1f}% of answers were cut off for any method, "
                            f"and dropping them moves no gap by more than {s:.3f}.")
     return rows, summary
+
+
+# ----------------------------------------------------------------------------- winning prompts (qualitative)
+def prompt_rows(runs) -> Tuple[List[List[str]], List[List[str]]]:
+    """Per-run final prompt text, and a per-method summary of how far each search moved from the starting prompt."""
+    def cell(t: str, n: int = 420) -> str:
+        t = " ".join(str(t).split()).replace("|", "\\|")
+        return t if len(t) <= n else t[: n - 1] + "…"
+    detail, summ = [], []
+    for name in ordered(runs):
+        words, same, n = [], 0, 0
+        for seed in sorted(runs[name]):
+            d = runs[name][seed]
+            final = d.get("best_instruction") or ""
+            pool = d.get("candidate_pool") or []
+            start = (pool[0].get("instruction") if pool else "") or ""
+            is_start = bool(start) and final.strip() == start.strip()
+            words.append(len(final.split()))
+            same += int(is_start)
+            n += 1
+            detail.append([name, str(seed), str(len(final.split())), "yes" if is_start else "no", cell(final)])
+        if n:
+            summ.append([name, str(n), f"{mean(words):.0f}", f"{same}/{n}"])
+    return detail, summ
 
 
 # ----------------------------------------------------------------------------- comparisons vs a reference method
@@ -274,7 +303,7 @@ def metric_rows(runs) -> Tuple[List[List[str]], List[dict]]:
                      f"{mean(var):.4f}", f"{mean(calls):.0f}", f"{mean(toks)/1000:.0f}k",
                      "n/a" if gain_per_call != gain_per_call else f"{1000*gain_per_call:+.2f}"])
         flat.append(dict(method=name, seeds=len(rs), dev=mean(dev), source_test=mean(src), dev_minus_test=mean(gap),
-                         new_data_acc=mean(ood), ood_gap=mean(og), worst_case=mean(worst), cross_domain_variance=mean(var),
+                         new_data_acc=mean(ood), ood_gap=mean(og), worst_case=mean(worst), worst_case_sd=sd(worst), cross_domain_variance=mean(var),
                          api_calls=mean(calls), tokens=mean(toks), gain_per_call=gain_per_call))
     return rows, flat
 
@@ -295,6 +324,47 @@ def per_domain_rows(runs) -> Tuple[List[str], List[List[str]]]:
         spread = f"{max(per) - min(per):.2f}" if len(per) > 1 else "n/a (one dataset)"
         rows.append([name] + cells + [f"{min(per):.2f}" if per else "n/a", spread])
     return ["Method"] + [f"{d}" for d in domains] + ["Worst dataset", "Spread between datasets"], rows
+
+
+# ----------------------------------------------------------------------------- macro-F1 (classification tasks)
+def macro_f1(recs: List[dict]) -> float:
+    """Macro-averaged F1 over the gold labels in `recs`. An answer with no parsable label counts as a miss for its gold class."""
+    labels = sorted({str(r["gold"]) for r in recs})
+    f1s = []
+    for lab in labels:
+        tp = sum(1 for r in recs if str(r["gold"]) == lab and r.get("predicted") == lab)
+        fp = sum(1 for r in recs if str(r["gold"]) != lab and r.get("predicted") == lab)
+        fn = sum(1 for r in recs if str(r["gold"]) == lab and r.get("predicted") != lab)
+        denom = 2 * tp + fp + fn
+        f1s.append(2 * tp / denom if denom else 0.0)
+    return mean(f1s)
+
+
+def is_classification(runs) -> bool:
+    """True when the gold answers are a handful of labels (sentiment, prompt safety), not free numbers."""
+    golds = {str(r["gold"]) for rs in runs.values() for d in rs.values() for recs in records(d).values() for r in recs}
+    return 2 <= len(golds) <= 5
+
+
+def f1_rows(runs) -> Tuple[List[str], List[List[str]]]:
+    domains = sorted({k for rs in runs.values() for d in rs.values() for k in ood_splits(d)})
+    headers = ["Method", "Source test"] + [k.split(":", 1)[1] for k in domains] + ["New data (pooled)"]
+    rows = []
+    for name in ordered(runs):
+        per = {"source_test": [], "pooled": []}
+        for k in domains:
+            per[k] = []
+        for d in runs[name].values():
+            rec = records(d)
+            per["source_test"].append(macro_f1(rec["source_test"]))
+            for k in domains:
+                if k in rec:
+                    per[k].append(macro_f1(rec[k]))
+            pool = [r for k in ood_splits(d) for r in rec[k]]
+            if pool:
+                per["pooled"].append(macro_f1(pool))
+        rows.append([name, ms(per["source_test"])] + [ms(per[k]) for k in domains] + [ms(per["pooled"])])
+    return headers, rows
 
 
 def guard_rows(runs) -> List[List[str]]:
@@ -438,14 +508,21 @@ def findings(runs, flat, cmp_zs, cmp_hw, trunc) -> List[str]:
         rob = max(opt, key=lambda f: f["worst_case"])
         out.append(f"**Dev optimism:** the largest dev − test gap is {big['method']} ({big['dev_minus_test']:+.2f}); "
                    "a large value means the search picked a prompt that looked better on the dev sample than it really is.")
-        out.append(f"**Most robust:** {rob['method']} has the best worst-case accuracy over the new datasets ({rob['worst_case']:.2f}).")
+        noise = max((f.get("worst_case_sd") or 0.0) for f in opt)
+        near = [f["method"] for f in opt if f["worst_case"] >= rob["worst_case"] - 0.02]
+        out.append(f"**Most robust:** {rob['method']} has the best worst-case accuracy over the new datasets ({rob['worst_case']:.2f})"
+                   + (f"; {', '.join(near)} are within 0.02 of it, so treat this as a tie, not a ranking." if len(near) > 1 else ".")
+                   + (" Seed-to-seed spread is large relative to these differences." if noise and noise > 0.03 else ""))
         orc = next((f for f in flat if any(is_oracle(d) for d in runs[f["method"]].values())), None)
         if orc and orc["new_data_acc"] == orc["new_data_acc"]:
             best = max(opt, key=lambda f: f["new_data_acc"])
             head = orc["new_data_acc"] - best["new_data_acc"]
-            if head > 0.005:
+            if head > 0.03:
                 out.append(f"**Headroom:** tuning on the new dataset (oracle) reaches {orc['new_data_acc']:.2f} on it, versus {best['new_data_acc']:.2f} for the best "
                            f"source-tuned optimizer ({best['method']}): {100*head:.1f} points left on the table by not seeing the target domain.")
+            elif head > 0.005:
+                out.append(f"**Headroom:** tuning on the new dataset (oracle) reaches {orc['new_data_acc']:.2f} on it, versus {best['new_data_acc']:.2f} for the best "
+                           f"source-tuned optimizer ({best['method']}): a {100*head:.1f}-point difference, within the noise of this sample size, so no clear benefit from seeing the target domain.")
             else:
                 out.append(f"**Headroom:** tuning on the new dataset (oracle) reaches {orc['new_data_acc']:.2f} on it, no better than {best['new_data_acc']:.2f} for the best "
                            f"source-tuned optimizer ({best['method']}): seeing the target domain did not help here.")
@@ -454,8 +531,18 @@ def findings(runs, flat, cmp_zs, cmp_hw, trunc) -> List[str]:
             out.append("**Cost:** no optimizer improved source-test accuracy over Zero-shot, so there is no gain per API call to report.")
         else:
             c = max(cheap, key=lambda f: f["gain_per_call"])
-            out.append(f"**Cost:** best gain per API call (source test vs Zero-shot) is {c['method']} ({1000*c['gain_per_call']:+.2f} points per 1000 calls).")
+            out.append(f"**Cost:** best gain per API call (source test vs Zero-shot) is {c['method']} ({1000*c['gain_per_call']:+.2f} points per 1000 calls); "
+                       "treat this as descriptive unless the Zero-shot comparison above shows a reliable source gain.")
     return out
+
+
+def scope_caveat(cfg: dict) -> str:
+    task, data = str(cfg.get("task", "")), str(cfg.get("dataset", ""))
+    if "safety" in task:
+        return (f"- One model, one task (prompt-safety classification: Unsafe means a harmful request or a jailbreak attempt), data `{data}`. "
+                "The datasets define the positive label differently (jailbreak technique, harmful request, toxic chat), so the shift is partly a change in what the label means. "
+                "Splits are balanced by label, so the accuracies are not real-world rates. The conclusions are about this setting.")
+    return "- One model, one task family (math word problems), one source → target shift (GSM8K → SVAMP). The conclusions are about this setting."
 
 
 # ----------------------------------------------------------------------------- report
@@ -500,18 +587,30 @@ def build(args) -> str:
     ph, prow = per_domain_rows(runs)
     md += ["## 4. Robustness across new datasets (Q2)\n", md_table(ph, prow),
            "Accuracy per new dataset, mean ± sd over seeds. Spread = best minus worst dataset; a small spread means the prompt holds up evenly across datasets. "
-           "With one new dataset there is no spread to measure: run with two or more (`OOD=svamp,gsmplus`).\n"]
+           "With one new dataset there is no spread to measure: run with two or more new datasets (e.g. `OOD=svamp,gsmplus`, or the two jailbreak sets).\n"]
     grows = guard_rows(runs)
     if grows:
         md += ["## 5. Confirmation guard decisions\n",
                md_table(["Method", "Runs", "Search kept starting prompt", "Winner checked", "Winner kept", "Starting prompt on confirm set", "Winner on confirm set"], grows),
                "The guard keeps the search winner only if it beats the starting prompt on separate source questions the search never saw; ties and losses keep the starting prompt.\n"]
-    md += ["## 6. Truncation audit (is the 512-token cap the confound?)\n",
+    md += [f"## 6. Truncation audit (is the {cap}-token cap the confound?)\n",
            md_table(["Method", "Answers", "Truncated", "Source", "New data", "Unparseable", "Mean output tokens", "Gap (all)", "Gap (cut-off dropped)"], trows),
            f"**Verdict: {tsum['verdict']}.** {tsum['text']}\n"]
     if sens:
         table, text, stable, ocap = sens
         md += [f"## 7. Token-cap sensitivity ({cap} vs {ocap})\n", table, text + "\n"]
+    pdetail, psumm = prompt_rows(runs)
+    if pdetail:
+        md += ["## 8. The prompts the optimizers chose (qualitative)\n",
+               md_table(["Method", "Runs", "Mean words in final prompt", "Final prompt = starting prompt"], psumm),
+               "Words in the final prompt show whether a search tends to make prompts longer. A final prompt equal to the starting prompt means the search found nothing it could verify as better.\n",
+               md_table(["Method", "Seed", "Words", "= start", "Final prompt"], pdetail),
+               "Read these for domain-specific cues (named datasets, entities, numbers or rules that only fit the source) and for rules that conflict across seeds or methods.\n"]
+    if is_classification(runs):
+        fh, frows = f1_rows(runs)
+        md += ["## 9. Macro-F1 (classification tasks)\n", md_table(fh, frows),
+               "Macro-F1 is the mean F1 over the labels, mean ± sd over seeds. Splits here are stratified (about half of each label), so it stays close to accuracy; "
+               "it drops below accuracy when a method over-predicts one label. An answer with no parsable label counts as wrong for its gold label.\n"]
     zs0 = next((f for f in flat if f["method"] == "Zero-shot"), None)
     ceiling = []
     if zs0 and max(zs0["source_test"], zs0["new_data_acc"]) >= 0.90:
@@ -524,8 +623,8 @@ def build(args) -> str:
                 "Treat a single win among many as a lead to confirm, not a conclusion."]
     md += ["## Caveats\n"] + ceiling + many + [
            f"- Question-level CIs are wide with {n_src} source and {n_new} new-data questions per seed; a method listed as having no reliable gain may still have a small real one. "
-           "Raise `N_PER_SPLIT` to tighten them.",
-           "- One model, one task family (math word problems), one source → target shift (GSM8K → SVAMP). The conclusions are about this setting.",
+           "Raise `N_PER_SPLIT` (or `N_TEST` for the jailbreak task, which only enlarges the test sets) to tighten them.",
+           scope_caveat(cfgs[0]),
            "- Seeds change the question sample and the optimizer's proposal sampling, so seed spread mixes data noise and search noise.",
            "- GEPA-lite and TextGrad-lite are simplified re-implementations; DSPy-GEPA and DSPy-MIPROv2 are the real DSPy optimizers, restricted to instruction-only search through this harness."]
     text = "\n".join(md) + "\n"

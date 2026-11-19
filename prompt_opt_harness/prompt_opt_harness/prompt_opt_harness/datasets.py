@@ -1,7 +1,9 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Dict, List, Tuple
+import json
+import os
+from dataclasses import asdict, dataclass, field
+from typing import Dict, List, Optional, Tuple
 
 from .prompts import BASE_INSTRUCTION, REASONING_BASE_INSTRUCTION
 
@@ -31,6 +33,8 @@ class Dataset:
     # A separate sample of the new datasets, never reported. Only oracle optimizers
     # (tune_on_target = True) may tune on it. Empty if the loader doesn't provide one.
     ood_val: Dict[str, List[Example]] = field(default_factory=dict)
+    # Plain-language notes from the loader (e.g. "JailbreakBench can only supply 100 test prompts"); saved with the sample.
+    notes: List[str] = field(default_factory=list)
 
     def lookup(self) -> Dict[str, Tuple[str, str]]:
         # text -> (label, domain), used by MockBackend to grade answers
@@ -41,6 +45,54 @@ class Dataset:
             for ex in examples:
                 table[ex.text] = (ex.label, ex.domain)
         return table
+
+
+SAMPLE_FORMAT = 1
+
+
+def dataset_to_dict(ds: Dataset) -> dict:
+    return {
+        "format": SAMPLE_FORMAT,
+        "source_domain": ds.source_domain,
+        "base_instruction": ds.base_instruction,
+        "notes": list(ds.notes),
+        "source": {"dev": [asdict(e) for e in ds.source.dev], "test": [asdict(e) for e in ds.source.test],
+                   "confirm": [asdict(e) for e in ds.source.confirm]},
+        "ood": {k: [asdict(e) for e in v] for k, v in ds.ood.items()},
+        "ood_val": {k: [asdict(e) for e in v] for k, v in ds.ood_val.items()},
+    }
+
+
+def dataset_from_dict(d: dict) -> Dataset:
+    if d.get("format") != SAMPLE_FORMAT:
+        raise ValueError(f"unknown saved-sample format {d.get('format')!r}")
+    ex = lambda rows: [Example(**r) for r in rows]  # noqa: E731
+    src = d["source"]
+    return Dataset(
+        source_domain=d["source_domain"],
+        source=DomainSplit(dev=ex(src["dev"]), test=ex(src["test"]), confirm=ex(src.get("confirm", []))),
+        ood={k: ex(v) for k, v in d["ood"].items()},
+        base_instruction=d["base_instruction"],
+        ood_val={k: ex(v) for k, v in d.get("ood_val", {}).items()},
+        notes=list(d.get("notes", [])),
+    )
+
+
+def save_dataset(ds: Dataset, path: str, meta: Optional[dict] = None) -> None:
+    """Freeze a sample to disk (written to a temp file first, so a crash never leaves half a file)."""
+    folder = os.path.dirname(path)
+    if folder:
+        os.makedirs(folder, exist_ok=True)
+    payload = {**dataset_to_dict(ds), "meta": meta or {}}
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False)
+    os.replace(tmp, path)
+
+
+def load_saved_dataset(path: str) -> Dataset:
+    with open(path, encoding="utf-8") as f:
+        return dataset_from_dict(json.load(f))
 
 
 def _mk(prefix: str, domain: str, rows: List[Tuple[str, str]]) -> List[Example]:

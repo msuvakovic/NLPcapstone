@@ -319,3 +319,47 @@ loader stops with a clear message before any model call, and `OOD=svamp ./run_al
 - Oracle baseline for the sentiment loader (only the reasoning loader provides `ood_val`)
 - The analysis assumes the reasoning logs (per-question records, schema v2); the sentiment evidence bundle on `apinero` uses its own format
 - A real TextGrad (DSPy 3.2 has none; TextGrad-lite is the stand-in)
+
+## Third task: prompt safety (jailbreak detection)
+
+A binary classification task: is a user prompt **Unsafe** (a harmful request or a jailbreak attempt) or **Safe**? It runs through
+the same harness, optimizers and analysis as the reasoning task.
+
+```
+pip3 install datasets openai scikit-learn
+TASK=jailbreak caffeinate -i bash run_all.sh        # quick check, full run, analysis (no demo page)
+TASK=jailbreak OPTIMIZERS=core SEEDS=2 N_PER_SPLIT=40 BUDGET=300 bash run_all.sh     # smaller
+```
+
+| | Dataset | Used as |
+| --- | --- | --- |
+| Source | `jackhhao/jailbreak-classification` | tuning (dev, confirmation) and source test; jailbreak vs benign prompts |
+| New data | `JailbreakBench/JBB-Behaviors` (`jbb`) | 100 harmful + 100 benign short requests |
+| New data | `lmsys/toxic-chat` test split (`toxicchat`) | real user chats; Unsafe = toxic **or** a jailbreak attempt |
+
+- **Balanced splits.** Every split is about half Unsafe and half Safe (ToxicChat is mostly safe in the wild), so accuracy is not
+  inflated by a majority class and the confidence intervals stay usable. The accuracies are therefore not real-world rates.
+  Results include **macro-F1** (section 9 of `results.md`).
+- **The label means different things** in the three datasets (jailbreak technique, harmful request, toxic chat), so the shift is
+  partly a change in what "Unsafe" means. Say so when reporting.
+- **Bigger test sets, same search cost.** `N_PER_SPLIT` sizes the tuning, confirmation and oracle samples (every search step scores
+  the whole tuning set, so this drives the run time). `N_TEST` sizes every *reported* test set and only adds final-evaluation
+  calls, so it tightens the confidence intervals cheaply:
+  `TASK=jailbreak N_PER_SPLIT=50 N_TEST=250 caffeinate -i bash run_all.sh`. `N_TEST` is a maximum: JailbreakBench has 200
+  prompts (100 per class), so with a 50-prompt oracle sample it supplies about 150 test prompts, and ToxicChat is limited by its
+  number of Unsafe rows; the run prints a note and the report uses the real sizes. If jackhhao's own test split is too small,
+  the rest of the test set is topped up from train rows that are in neither the tuning nor the confirmation sample (also printed).
+  A bigger test set contains the smaller one, and the oracle sample does not change with `N_TEST`.
+  With only 200 JailbreakBench prompts, the seeds reuse most of the same prompts, so treat that dataset's pooled confidence
+  interval as optimistic.
+- **The sample is saved.** The first run draws each seed's sample and writes it to `samples/<task>_seed<k>_...json`; every later
+  run (including `--resume`) loads that file, so the questions never change between runs or machines. Delete a file to redraw it.
+  `samples/jailbreak_*` contains harmful prompts and is in `.gitignore`: back it up yourself (copy the folder), do not commit it.
+- **Prompts are delimited** (`<<< ... >>>`) so the model classifies the text instead of obeying it. Texts are cut at 1500 characters.
+- Defaults for this task: `MAX_TOKENS=256`, logs in `logs/after_jailbreak`, results in `analysis/after_jailbreak`.
+  The truncation audit and everything else work as for reasoning.
+- The data contains harmful text. The demo page is skipped for this task; keep raw examples out of slides.
+- **Not verified against the real downloads.** The column names (`prompt`/`type`, `Goal`, `user_input`/`toxicity`/`jailbreaking`)
+  come from the dataset cards and were only tested with stand-in data; some Hugging Face datasets require accepting terms first.
+  If a download fails or a column is missing the loader stops with a clear message before any model call. Run the quick check first.
+- Code: `prompt_opt_harness/real_datasets_jailbreak.py`, `JAILBREAK_TASK` in `tasks.py`, `--task jailbreak` in `run_groq_reasoning_real_data.py`.
