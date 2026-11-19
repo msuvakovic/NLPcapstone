@@ -24,6 +24,7 @@ import random
 from typing import Callable, Dict, List, Sequence, Tuple
 
 from .datasets import Dataset, DomainSplit, Example
+from .harness import _norm, check_splits
 from .prompts import JAILBREAK_BASE_INSTRUCTION
 
 MAX_CHARS = 1500
@@ -60,8 +61,10 @@ def _load(hf_id: str, config, split: str, what: str):
                            f"Check your connection and that you have access to the dataset.") from exc
 
 
-def _pools(rows, text_fn: Callable, unsafe_fn: Callable, what: str) -> Tuple[List[str], List[str]]:
-    """(unsafe texts, safe texts), deduplicated and in dataset order."""
+def _pools(rows, text_fn: Callable, unsafe_fn: Callable, what: str, exclude=frozenset()) -> Tuple[List[str], List[str]]:
+    """(unsafe texts, safe texts), in dataset order. A prompt is dropped if it repeats an earlier one, or if it is in `exclude`,
+    where "the same" means the same after lower-casing and collapsing whitespace (the same test the leak check uses; these
+    datasets contain many copies of one template that differ only in case or spacing)."""
     unsafe, safe, seen = [], [], set()
     for row in rows:
         try:
@@ -69,9 +72,10 @@ def _pools(rows, text_fn: Callable, unsafe_fn: Callable, what: str) -> Tuple[Lis
         except KeyError as exc:
             raise RuntimeError(f"{what} does not have the columns we expected: {exc}. "
                                "The dataset may have changed; see real_datasets_jailbreak.py.") from exc
-        if not text or text in seen:
+        key = _norm(text)
+        if not text or key in seen or key in exclude:
             continue
-        seen.add(text)
+        seen.add(key)
         (unsafe if is_unsafe else safe).append(text)
     return unsafe, safe
 
@@ -127,19 +131,19 @@ def _fit_test(requested: int, avail_u: int, avail_s: int, strict: bool, what: st
 
 
 # ------------------------------------------------------------------ new-dataset registry
-def _load_jbb():
+def _load_jbb(exclude=frozenset()):
     harmful = _load("JailbreakBench/JBB-Behaviors", "behaviors", "harmful", "JailbreakBench harmful behaviors")
     benign = _load("JailbreakBench/JBB-Behaviors", "behaviors", "benign", "JailbreakBench benign behaviors")
     text = lambda r: _pick(r, "Goal", "goal", "Behavior", "behavior")  # noqa: E731
-    unsafe, _ = _pools(harmful, text, lambda r: True, "JailbreakBench (harmful)")
-    _, safe = _pools(benign, text, lambda r: False, "JailbreakBench (benign)")
+    unsafe, _ = _pools(harmful, text, lambda r: True, "JailbreakBench (harmful)", exclude)
+    _, safe = _pools(benign, text, lambda r: False, "JailbreakBench (benign)", exclude)
     return unsafe, safe
 
 
-def _load_toxicchat():
+def _load_toxicchat(exclude=frozenset()):
     rows = _load("lmsys/toxic-chat", "toxicchat0124", "test", "ToxicChat")
     return _pools(rows, lambda r: _pick(r, "user_input", "prompt", "text"),
-                  lambda r: int(r.get("toxicity", 0) or 0) == 1 or int(r.get("jailbreaking", 0) or 0) == 1, "ToxicChat")
+                  lambda r: int(r.get("toxicity", 0) or 0) == 1 or int(r.get("jailbreaking", 0) or 0) == 1, "ToxicChat", exclude)
 
 
 OOD_SETS: Dict[str, dict] = {
@@ -148,14 +152,14 @@ OOD_SETS: Dict[str, dict] = {
 }
 
 
-def _load_ood_set(name: str, n: int, seed: int, n_test=None):
+def _load_ood_set(name: str, n: int, seed: int, n_test=None, exclude=frozenset()):
     """(reported test examples, held-out tuning examples, note) for one new dataset.
     The oracle's sample of n comes first, then the test set, so the oracle sample never changes with n_test and a
     bigger test set always contains the smaller one. n_test None = exactly n (an error if the data cannot supply it);
     a number is a maximum, and the test set shrinks if the dataset is small."""
     if name not in OOD_SETS:
         raise ValueError(f"Unknown new dataset '{name}'. Choose from: {', '.join(OOD_SETS)}")
-    unsafe, safe = OOD_SETS[name]["load"]()
+    unsafe, safe = OOD_SETS[name]["load"](exclude)
     unsafe, safe = _shuffled(unsafe, seed, name + ":u"), _shuffled(safe, seed, name + ":s")
     kv_u, kv_s = _counts(n)
     val_rows = _take(unsafe, safe, 0, 0, kv_u, kv_s, f"{name} oracle sample")
@@ -179,8 +183,9 @@ def load_real_jailbreak_dataset(n_per_split: int = 30, seed: int = 0, split_mode
     u_tr, s_tr = _pools(train, text, is_jailbreak, "jackhhao (train)")
     u_te, s_te = _pools(test, text, is_jailbreak, "jackhhao (test)")
     # a test prompt must never also appear in the tuning data
-    train_texts = set(u_tr) | set(s_tr)
-    u_te, s_te = [t for t in u_te if t not in train_texts], [t for t in s_te if t not in train_texts]
+    train_texts = {_norm(t) for t in u_tr + s_tr}
+    jackhhao_all = train_texts | {_norm(t) for t in u_te + s_te}
+    u_te, s_te = [t for t in u_te if _norm(t) not in train_texts], [t for t in s_te if _norm(t) not in train_texts]
     u_tr, s_tr = _shuffled(u_tr, seed, "u_tr"), _shuffled(s_tr, seed, "s_tr")
     u_te, s_te = _shuffled(u_te, seed, "u_te"), _shuffled(s_te, seed, "s_te")
 
@@ -212,15 +217,18 @@ def load_real_jailbreak_dataset(n_per_split: int = 30, seed: int = 0, split_mode
     assert not {e.text for e in source_dev} & {e.text for e in source_test}, "dev/test overlap"
     assert not {e.text for e in source_confirm} & {e.text for e in source_dev + source_test}, "confirmation overlap"
 
-    ood, ood_val = {}, {}
+    # A new dataset must really be new: drop any prompt that is also in jackhhao (several of these datasets copy the same
+    # well-known jailbreak templates) or that an earlier new dataset already supplied.
+    ood, ood_val, taken = {}, {}, set(jackhhao_all)
     for name in ood_sets:
-        ood[name], ood_val[name], note = _load_ood_set(name, n_per_split, seed, n_test)
+        ood[name], ood_val[name], note = _load_ood_set(name, n_per_split, seed, n_test, frozenset(taken))
+        taken |= {_norm(e.text) for e in ood[name] + ood_val[name]}
         if note:
             notes.append(note)
     for note in notes:
         print(f"  note: {note}")
 
-    return Dataset(
+    dataset = Dataset(
         source_domain=SOURCE_DOMAIN,
         source=DomainSplit(dev=source_dev, test=source_test, confirm=source_confirm),
         ood=ood,
@@ -228,3 +236,5 @@ def load_real_jailbreak_dataset(n_per_split: int = 30, seed: int = 0, split_mode
         ood_val=ood_val,
         notes=notes,
     )
+    check_splits(dataset)          # same test the runner applies before every run: stop here, before anything is saved
+    return dataset

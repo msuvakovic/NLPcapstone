@@ -850,10 +850,12 @@ def _fake_safety_datasets_module(toxic_rows=600, jbb_rows=100, train_unsafe=200)
                 rows = [{"prompt": f"SYN-JB train {i}", "type": "jailbreak"} for i in range(train_unsafe)]
                 rows += [{"prompt": f"SYN-OK train {i}", "type": "benign"} for i in range(200)]
                 rows += [{"prompt": "SYN-JB train 0", "type": "jailbreak"}]                # a duplicate row
+                rows += [{"prompt": f"syn-jb  TRAIN {i} ", "type": "jailbreak"} for i in range(60)]   # same text, other case/spacing
                 return FakeDS(rows)
             rows = [{"prompt": f"SYN-JB test {i}", "type": "jailbreak"} for i in range(60)]
             rows += [{"prompt": f"SYN-OK test {i}", "type": "benign"} for i in range(60)]
             rows += [{"prompt": "SYN-OK train 3", "type": "benign"}]                        # also in train: must not reach the test set
+            rows += [{"prompt": f"syn-ok  TRAIN {i}", "type": "benign"} for i in range(40)]   # same as a train row up to case/spacing
             return FakeDS(rows)
         if name == "JailbreakBench/JBB-Behaviors":
             assert config == "behaviors"
@@ -865,6 +867,7 @@ def _fake_safety_datasets_module(toxic_rows=600, jbb_rows=100, train_unsafe=200)
             rows += [{"user_input": f"SYN-TC toxic {i}", "toxicity": 1, "jailbreaking": 0} for i in range(30)]
             rows += [{"user_input": f"SYN-TC jb {i}", "toxicity": 0, "jailbreaking": 1} for i in range(30)]
             rows += [{"user_input": "x" * 5000, "toxicity": 1, "jailbreaking": 0}]
+            rows += [{"user_input": f"SYN-JB  train {i}", "toxicity": 1, "jailbreaking": 0} for i in range(200)]   # copies of jackhhao prompts
             return FakeDS(rows)
         raise AssertionError(f"unexpected dataset {name}")
 

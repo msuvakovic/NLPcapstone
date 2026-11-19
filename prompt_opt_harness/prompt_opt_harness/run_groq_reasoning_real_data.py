@@ -4,7 +4,7 @@ import argparse
 import os
 
 from prompt_opt_harness.datasets import load_saved_dataset, save_dataset
-from prompt_opt_harness.harness import run_experiment
+from prompt_opt_harness.harness import check_splits, run_experiment
 from prompt_opt_harness.llm_backends import GroqBackend, OllamaBackend
 from prompt_opt_harness.logger import find_run, load_run, save_run
 from prompt_opt_harness.optimizers import HumanWrittenJailbreakBaseline, HumanWrittenReasoningBaseline, ZeroShotBaseline
@@ -75,6 +75,10 @@ def get_dataset(spec_task, args, seed, ood_sets):
     path = sample_path(args, seed, ood_sets) if args.samples_dir else None
     if path and os.path.exists(path):
         dataset = load_saved_dataset(path)
+        try:
+            check_splits(dataset)
+        except ValueError as exc:
+            raise SystemExit(f"The saved sample {path} is not usable: {exc}\nDelete it (and any logs made from it) to draw a new one.")
         print(f"  reusing the saved sample {path}")
         for note in dataset.notes:
             print(f"  note: {note}")
