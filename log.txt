@@ -1,3 +1,41 @@
+=== GEMMA4 GEPA / EVOPROMPT / ADAEVOLVE PILOT | COMPLETED 2026-10-17 ===
+No OOD improvement established. Keep the base as default.
+One search seed per method; 2,226 requests out of the approved 4,000-attempt cap.
+Zero failures; 256 exact-cache hits; 460,616 input + 11,318 output = 471,934 tokens.
+
+Method                 | Selection | Confirmation | Final source | Amazon | Tweets | Mean OOD
+Base                   | 98.44%    | 95.31%       | 98.44%       | 95.83% | 93.75% | 94.79%
+Official GEPA 0.1.4     | 98.44%    | 95.31%       | 98.44%       | 95.83% | 93.75% | 94.79%
+Repository EvoPrompt-lite| 98.44%   | 95.31%       | 98.44%       | 95.83% | 93.75% | 94.79%
+AdaEvolve prompt adapter| 100.00%   | 95.31%       | 95.31%       | 95.83% | 92.71% | 94.27%
+
+GEPA and EvoPrompt-lite selected exactly the base; repeated rows share predictions.
+AdaEvolve gained one selection example (63/64 -> 64/64), but tied confirmation (61/64),
+lost two final source examples, and lost one net OOD example (181/192 vs base 182/192).
+OOD change -0.52 pp; exploratory paired 95% interval [-2.60,+1.04] pp includes zero.
+This is consistent with selection overfitting, not proof of a reliable decline/general ranking.
+All final labels were valid. Final targets never guided optimization or selection.
+
+Shared limits: 768 distinct prompt/example evaluations and 24 proposals per method.
+Classification output cap 16; proposal cap 2,048. All choices froze before held-out inference.
+GEPA: 8 complete candidates including base, 709 evaluations, 11 proposals, 267,445 search tokens.
+EvoPrompt-lite: 4 candidates including base, 320 evaluations, 24 proposals, 26,976 search tokens.
+AdaEvolve: 11 candidates including base, 768 evaluations, 10 proposals, 102,763 search tokens.
+Logical tokens include cached evaluations; no latency or billing claim.
+AdaEvolve's selected prompt has 113 words vs base 11; mean final input tokens 206.75 vs 80.75 (2.56x).
+Its 10 iterations used two islands and adaptive sampling; no meta-guidance, migration or spawning ran.
+EvoPrompt-lite is not reference GA/DE. AdaEvolve uses actual pinned SkyDiscover components with a
+custom prompt-optimization loop, not a full reproduction of the paper's program-discovery setup.
+
+448 fresh balanced examples: 64 each training/selection/confirmation/final source; 96 each Amazon/tweets.
+Excluded 2,566 recoverable prior normalized texts and shared eight-word spans across all splits.
+SST-2 source samples use the training pool, minimum 12 words. Semantic/pretraining independence
+is not guaranteed. These percentages are not before/after comparisons with older pilots.
+135 offline checks PASS. Full cache replay PASS: all searches and all 640 unique held-out
+prediction rows, zero model calls. Frozen source/dependency/data hashes and request cap validated.
+Evidence: output/evolution_pilot_2026-10-17/{findings.md,report.md,summary.json,diagnostics.json,
+protocol.json,execution.json,offline_tests.json,verification.json}; raw searches/predictions also saved.
+
 === GEMMA4 OPTIMIZATION-ROUND PILOT | COMPLETED 2026-10-13 ===
 Tested 0, 1, 2, 4, 8 and 16 proposal attempts across three search seeds.
 All 18 checkpoint choices retained the identical base prompt. Keep base as default.

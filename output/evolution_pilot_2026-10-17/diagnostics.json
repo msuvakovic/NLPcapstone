@@ -1,0 +1,139 @@
+{
+  "protocol_hash": "a745800fc10accd8499af116e357503fd819c5be90da3f03a5a2f914c774ea1c",
+  "posthoc": true,
+  "paired_outcomes": {
+    "confirmation": {
+      "gepa": {
+        "n": 64,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "evoprompt": {
+        "n": 64,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "adaevolve": {
+        "n": 64,
+        "fixes": 2,
+        "regressions": 2,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      }
+    },
+    "sst2": {
+      "gepa": {
+        "n": 64,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "evoprompt": {
+        "n": 64,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "adaevolve": {
+        "n": 64,
+        "fixes": 0,
+        "regressions": 2,
+        "net_correct": -2,
+        "exploratory_exact_two_sided_p": 0.5
+      }
+    },
+    "amazon": {
+      "gepa": {
+        "n": 96,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "evoprompt": {
+        "n": 96,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "adaevolve": {
+        "n": 96,
+        "fixes": 1,
+        "regressions": 1,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      }
+    },
+    "tweets": {
+      "gepa": {
+        "n": 96,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "evoprompt": {
+        "n": 96,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "adaevolve": {
+        "n": 96,
+        "fixes": 0,
+        "regressions": 1,
+        "net_correct": -1,
+        "exploratory_exact_two_sided_p": 1
+      }
+    },
+    "ood": {
+      "gepa": {
+        "n": 192,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "evoprompt": {
+        "n": 192,
+        "fixes": 0,
+        "regressions": 0,
+        "net_correct": 0,
+        "exploratory_exact_two_sided_p": 1
+      },
+      "adaevolve": {
+        "n": 192,
+        "fixes": 1,
+        "regressions": 2,
+        "net_correct": -1,
+        "exploratory_exact_two_sided_p": 1
+      }
+    }
+  },
+  "prior_excluded_texts": 2566,
+  "selected_instruction_shared_source_eight_word_spans": {
+    "gepa": [],
+    "evoprompt": [],
+    "adaevolve": []
+  },
+  "adaevolve": {
+    "iterations": 10,
+    "meta_guidance_events": 0,
+    "final_islands": 2,
+    "sampling_modes": [
+      "balanced",
+      "exploitation",
+      "exploration"
+    ]
+  },
+  "mean_final_input_tokens_ratio": 2.5603715170278636,
+  "interpretation": "Exploratory diagnostics only; no selection or default changes based on held-out data."
+}

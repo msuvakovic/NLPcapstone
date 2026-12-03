@@ -1,0 +1,154 @@
+{
+  "protocol_hash": "a745800fc10accd8499af116e357503fd819c5be90da3f03a5a2f914c774ea1c",
+  "methods": {
+    "base": {
+      "prompt_id": "3544e528e123fff1aab2fbc1c1822c25b6e1a27598244e6c8d342d420c9129a0",
+      "prompt_words": 11,
+      "sst2": {
+        "accuracy": 0.984375,
+        "macro_f1": 0.9843711843711844,
+        "n": 64
+      },
+      "amazon": {
+        "accuracy": 0.9583333333333334,
+        "macro_f1": 0.9583152409900131,
+        "n": 96
+      },
+      "tweets": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.9373913043478261,
+        "n": 96
+      },
+      "ood_accuracy": 0.9479166666666667,
+      "worst_ood_accuracy": 0.9375,
+      "invalid": 0,
+      "mean_input_tokens": 80.75,
+      "confirmation_accuracy": 0.953125,
+      "ood_delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "ood_delta": 0.0
+    },
+    "gepa": {
+      "prompt_id": "3544e528e123fff1aab2fbc1c1822c25b6e1a27598244e6c8d342d420c9129a0",
+      "prompt_words": 11,
+      "sst2": {
+        "accuracy": 0.984375,
+        "macro_f1": 0.9843711843711844,
+        "n": 64
+      },
+      "amazon": {
+        "accuracy": 0.9583333333333334,
+        "macro_f1": 0.9583152409900131,
+        "n": 96
+      },
+      "tweets": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.9373913043478261,
+        "n": 96
+      },
+      "ood_accuracy": 0.9479166666666667,
+      "worst_ood_accuracy": 0.9375,
+      "invalid": 0,
+      "mean_input_tokens": 80.75,
+      "confirmation_accuracy": 0.953125,
+      "ood_delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "ood_delta": 0.0,
+      "validation_accuracy": 0.984375,
+      "search_resources": {
+        "unique_example_evaluations": 709,
+        "evaluation_cap": 768,
+        "proposal_calls": 11,
+        "proposal_cap": 24,
+        "logical_input_tokens": 260573,
+        "logical_output_tokens": 6872
+      },
+      "candidates": 8,
+      "stop_reason": "completed_or_budget_boundary"
+    },
+    "evoprompt": {
+      "prompt_id": "3544e528e123fff1aab2fbc1c1822c25b6e1a27598244e6c8d342d420c9129a0",
+      "prompt_words": 11,
+      "sst2": {
+        "accuracy": 0.984375,
+        "macro_f1": 0.9843711843711844,
+        "n": 64
+      },
+      "amazon": {
+        "accuracy": 0.9583333333333334,
+        "macro_f1": 0.9583152409900131,
+        "n": 96
+      },
+      "tweets": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.9373913043478261,
+        "n": 96
+      },
+      "ood_accuracy": 0.9479166666666667,
+      "worst_ood_accuracy": 0.9375,
+      "invalid": 0,
+      "mean_input_tokens": 80.75,
+      "confirmation_accuracy": 0.953125,
+      "ood_delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "ood_delta": 0.0,
+      "validation_accuracy": 0.984375,
+      "search_resources": {
+        "unique_example_evaluations": 320,
+        "evaluation_cap": 768,
+        "proposal_calls": 24,
+        "proposal_cap": 24,
+        "logical_input_tokens": 25700,
+        "logical_output_tokens": 1276
+      },
+      "candidates": 4,
+      "stop_reason": "Proposal-call limit reached"
+    },
+    "adaevolve": {
+      "prompt_id": "524c431184f5695d42a1edc17a1fb6bd187f2fc6c93a3e4eabc954abaa660779",
+      "prompt_words": 113,
+      "sst2": {
+        "accuracy": 0.953125,
+        "macro_f1": 0.9530217763640811,
+        "n": 64
+      },
+      "amazon": {
+        "accuracy": 0.9583333333333334,
+        "macro_f1": 0.9583152409900131,
+        "n": 96
+      },
+      "tweets": {
+        "accuracy": 0.9270833333333334,
+        "macro_f1": 0.927012056044314,
+        "n": 96
+      },
+      "ood_accuracy": 0.9427083333333334,
+      "worst_ood_accuracy": 0.9270833333333334,
+      "invalid": 0,
+      "mean_input_tokens": 206.75,
+      "confirmation_accuracy": 0.953125,
+      "ood_delta_ci95": [
+        -0.026041666666666664,
+        0.010416666666666668
+      ],
+      "ood_delta": -0.00520833333333337,
+      "validation_accuracy": 1.0,
+      "search_resources": {
+        "unique_example_evaluations": 768,
+        "evaluation_cap": 768,
+        "proposal_calls": 10,
+        "proposal_cap": 24,
+        "logical_input_tokens": 100361,
+        "logical_output_tokens": 2402
+      },
+      "candidates": 11,
+      "stop_reason": "completed_or_budget_boundary"
+    }
+  }
+}

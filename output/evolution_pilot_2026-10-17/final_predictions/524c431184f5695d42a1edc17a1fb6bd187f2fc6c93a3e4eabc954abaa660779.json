@@ -1,0 +1,4617 @@
+{
+  "protocol_hash": "a745800fc10accd8499af116e357503fd819c5be90da3f03a5a2f914c774ea1c",
+  "data_hash": "4d228257c1012a4686a19c6f5419c5351b264d97d6cd5f954339c75a071a98e8",
+  "data": {
+    "instruction": "Act as an expert linguistic analyst specializing in sentiment detection. Your task is to classify the overarching sentiment of the provided text as either Positive or Negative.\n\nTo ensure accuracy, follow these analytical steps:\n1. Identify the primary subject and the author's ultimate stance toward it.\n2. Distinguish between descriptive criticism (which may be part of a positive review) and genuine negative sentiment.\n3. Evaluate the weight of modifiers and adjectives to determine if the overall tone is favorable or unfavorable, even in the presence of complex or paradoxical phrasing.\n4. Resolve any conflicting signals by prioritizing the final conclusion or the most emphatic descriptor.\n\nRespond with exactly one word: Positive or Negative.",
+    "predictions": [
+      {
+        "id": "sst2:evolution:source_test:26074",
+        "text": "willingness to explore its principal characters with honesty , insight and humor",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 2,
+          "total_tokens": 180,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:14178",
+        "text": "it does n't flinch from its unsettling prognosis , namely , that the legacy of war is a kind of perpetual pain .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 2,
+          "total_tokens": 194,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:48158",
+        "text": "it 's virtually impossible to like any of these despicable characters .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 2,
+          "total_tokens": 181,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:51349",
+        "text": "like the rugrats movies , the wild thornberrys movie does n't offer much more than the series",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 2,
+          "total_tokens": 190,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:13064",
+        "text": "a rude black comedy about the catalytic effect a holy fool has upon those around him in the cutthroat world of children 's television .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 2,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:35302",
+        "text": "appeal to those without much interest in the elizabethans ( as well as rank frustration from those in the know about rubbo 's dumbed-down tactics )",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 198,
+          "completion_tokens": 2,
+          "total_tokens": 200,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:3655",
+        "text": "knows everything and answers all questions , is visually smart , cleverly written , and nicely realized",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 183,
+          "completion_tokens": 2,
+          "total_tokens": 185,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:55680",
+        "text": "trailer trash cinema so uncool the only thing missing is the `` gadzooks ! ''",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 184,
+          "completion_tokens": 2,
+          "total_tokens": 186,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:342",
+        "text": "not everything in this ambitious comic escapade works , but coppola , along with his sister , sofia , is a real filmmaker",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 2,
+          "total_tokens": 194,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:39908",
+        "text": "may take on a striking new significance for anyone who sees the film",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 2,
+          "total_tokens": 181,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:38848",
+        "text": "length , awash in self-consciously flashy camera effects , droning house music and flat , flat dialogue",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 2,
+          "total_tokens": 189,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:16720",
+        "text": "touched by the film 's conviction that all life centered on that place , that time and that sport",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 2,
+          "total_tokens": 188,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:28368",
+        "text": "'s as comprehensible as any dummies guide , something even non-techies can enjoy .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 2,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:8081",
+        "text": "offers much to absorb and even more to think about after the final frame .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 2,
+          "total_tokens": 183,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:37033",
+        "text": "but ... in trying to capture the novel 's deeper intimate resonances , the film has -- ironically - distanced us from the characters .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 2,
+          "total_tokens": 194,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:20422",
+        "text": ", my mind kept returning to one anecdote for comparison : the cartoon in japan that gave people seizures .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 2,
+          "total_tokens": 188,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:10964",
+        "text": "- west coast rap wars , this modern mob music drama never fails to fascinate .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 183,
+          "completion_tokens": 2,
+          "total_tokens": 185,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:30818",
+        "text": "sayles has a knack for casting , often resurrecting performers who rarely work in movies now ... and drawing flavorful performances from bland actors .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 2,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:55240",
+        "text": "the quirky drama touches the heart and the funnybone thanks to the energetic and always surprising performance by rachel griffiths .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 2,
+          "total_tokens": 192,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:55432",
+        "text": ", is that it has none of the pushiness and decibel volume of most contemporary comedies .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 2,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:49963",
+        "text": "take care is nicely performed by a quintet of actresses , but nonetheless it drags during its 112-minute length .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 2,
+          "total_tokens": 194,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:61690",
+        "text": "come to believe that nachtwey hates the wars he shows and empathizes with the victims he reveals",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 2,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:54284",
+        "text": "an incredibly narrow in-joke targeted to the tiniest segment of an already obscure demographic .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 184,
+          "completion_tokens": 2,
+          "total_tokens": 186,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:8953",
+        "text": "' dwells on crossing-over mumbo jumbo , manipulative sentimentality , and sappy dialogue .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 2,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:24227",
+        "text": "the connected stories of breitbart and hanussen are actually fascinating , but the filmmaking in invincible is such that the movie does not do them justice .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 2,
+          "total_tokens": 197,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:52231",
+        "text": "starts slowly , but adrien brody -- in the title role -- helps make the film 's conclusion powerful and satisfying",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 2,
+          "total_tokens": 192,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:48335",
+        "text": "is a heavyweight film that fights a good fight on behalf of the world 's endangered reefs",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 184,
+          "completion_tokens": 2,
+          "total_tokens": 186,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:59613",
+        "text": "i 've yet to find an actual vietnam war combat movie actually produced by either the north or south vietnamese , but at least now we 've got something pretty damn close",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 201,
+          "completion_tokens": 2,
+          "total_tokens": 203,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:13098",
+        "text": "a solidly constructed , entertaining thriller that stops short of true inspiration",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 2,
+          "total_tokens": 180,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:45011",
+        "text": "creates a drama with such a well-defined sense of place and age -- as in , 15 years old -- that the torments and angst become almost as operatic to us as they are to her characters .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 210,
+          "completion_tokens": 2,
+          "total_tokens": 212,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:16647",
+        "text": "what the movie lacks in action it more than makes up for in drama , suspense , revenge , and romance .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 2,
+          "total_tokens": 190,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:11154",
+        "text": "signals director rick famuyiwa 's emergence as an articulate , grown-up voice in african-american cinema .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 2,
+          "total_tokens": 191,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:39183",
+        "text": ", this melancholic film noir reminded me a lot of memento ...",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 2,
+          "total_tokens": 182,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:9041",
+        "text": "a complicated hero who is a welcome relief from the usual two-dimensional offerings",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 2,
+          "total_tokens": 183,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:32565",
+        "text": "clockstoppers if you have nothing better to do with 94 minutes .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:36114",
+        "text": "executed with such gentle but insistent sincerity , with such good humor and appreciation of the daily grind that only the most hardhearted scrooge could fail to respond",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 197,
+          "completion_tokens": 2,
+          "total_tokens": 199,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:8722",
+        "text": "is delicately narrated by martin landau and directed with sensitivity and skill by dana janklowicz-mann .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 2,
+          "total_tokens": 190,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:17212",
+        "text": "the film boasts at least a few good ideas and features some decent performances , but the result is disappointing",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 2,
+          "total_tokens": 188,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:31509",
+        "text": "landmark as monumental as disney 's 1937 breakthrough snow white and the seven dwarfs",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 2,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:40997",
+        "text": "roman polanski 's autobiographical gesture at redemption is better than ` shindler 's list ' - it is more than merely a holocaust movie",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 2,
+          "total_tokens": 197,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:21572",
+        "text": "a semi-autobiographical film that 's so sloppily written and cast that you can not believe anyone more central to the creation of bugsy than the caterer",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 201,
+          "completion_tokens": 2,
+          "total_tokens": 203,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:1917",
+        "text": "does a great combination act as narrator , jewish grandmother and subject --",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 2,
+          "total_tokens": 182,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:62885",
+        "text": "produced in recent memory , even if it 's far tamer than advertised",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 2,
+          "total_tokens": 183,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:65667",
+        "text": "viewers are asked so often to suspend belief that were it not for holm 's performance , the film would be a total washout .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 2,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:60932",
+        "text": "it 's begun to split up so that it can do even more damage",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 2,
+          "total_tokens": 183,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:16910",
+        "text": "this trifling romantic comedy in which opposites attract for no better reason than that the screenplay demands it",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 184,
+          "completion_tokens": 2,
+          "total_tokens": 186,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:46916",
+        "text": "the lousy john q all but spits out denzel washington 's fine performance in the title role .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 2,
+          "total_tokens": 188,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:33186",
+        "text": "( stephen ) earnhart 's film is more about the optimism of a group of people who are struggling to give themselves a better lot in life than the ones they currently have .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 203,
+          "completion_tokens": 2,
+          "total_tokens": 205,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:33526",
+        "text": "ever seen , constantly pulling the rug from underneath us , seeing things from new sides , plunging deeper , getting more intense",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 2,
+          "total_tokens": 191,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:26106",
+        "text": "try to balance pointed , often incisive satire and unabashed sweetness , with results that are sometimes bracing , sometimes baffling and quite often , and in unexpected ways , touching",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 199,
+          "completion_tokens": 2,
+          "total_tokens": 201,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:33052",
+        "text": "rifkin no doubt fancies himself something of a hubert selby jr. , but there is n't an ounce of honest poetry in his entire script ; it 's simply crude and unrelentingly exploitative",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 210,
+          "completion_tokens": 2,
+          "total_tokens": 212,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:3460",
+        "text": "is so convinced of its own brilliance that , if it were a person , you 'd want to smash its face in",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 2,
+          "total_tokens": 192,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:63502",
+        "text": "is sickly entertainment at best and mind-destroying cinematic pollution at worst .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 2,
+          "total_tokens": 183,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:63000",
+        "text": "is put in an impossible spot because his character 's deceptions ultimately undo him and the believability of the entire scenario",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:13535",
+        "text": "support the premise other than fling gags at it to see which ones shtick",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:29931",
+        "text": "when all is said and done , she loves them to pieces -- and",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 2,
+          "total_tokens": 182,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:51010",
+        "text": "bounds along with the rat-a-tat energy of `` his girl friday , '' maintaining a light touch while tackling serious themes",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:50285",
+        "text": "for attention it nearly breaks its little neck trying to perform entertaining tricks",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 2,
+          "total_tokens": 181,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:33297",
+        "text": "the chateau has one very funny joke and a few other decent ones , but",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:8306",
+        "text": "boils down to a transparently hypocritical work that feels as though it 's trying to set the women 's liberation movement back 20 years . '",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 198,
+          "completion_tokens": 2,
+          "total_tokens": 200,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:17931",
+        "text": "nicholas nickleby is too much like a fragment of an underdone potato .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 183,
+          "completion_tokens": 2,
+          "total_tokens": 185,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:38385",
+        "text": "the cheap , graceless , hackneyed sci-fi serials of the '30s and '40s",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:38221",
+        "text": "green is ) the comedy equivalent of saddam hussein , and i 'm just about ready to go to the u.n. and ask permission for a preemptive strike .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 202,
+          "completion_tokens": 2,
+          "total_tokens": 204,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:source_test:51335",
+        "text": "despite an impressive roster of stars and direction from kathryn bigelow , the weight of water is oppressively heavy .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "source_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 2,
+          "total_tokens": 191,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:248789",
+        "text": "I am very pleased with this product. The quantity for the price was very fair, and the packaging was nice as well. Thank you",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 2,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:33918",
+        "text": "this music sucks hippies are stupid they can't hold their heads up cause their dreadlocks are so heavy and they wear pants made out of quilts.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 197,
+          "completion_tokens": 2,
+          "total_tokens": 199,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:382160",
+        "text": "PRICE IS A GOOD DEAL FROM AMAZON. IT IS ALSO A VERY HEALTHY PRODUCT. I WOULD DEFINITELY RECOMMEND IT TO MY FRIENDS.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 196,
+          "completion_tokens": 2,
+          "total_tokens": 198,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:390704",
+        "text": "Bought this one new a couple of years ago.First few CD's burned were [not very good] as it errorred out towards the end of the burn cycle.Getting diffrent blank discs helped for a while.Worked so-so for a few years until now.Lately the lights started blinking all the time, making weird noises, tray doesn't open/shut all the way and totally not working. A little premature considering how much I used it...",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 261,
+          "completion_tokens": 2,
+          "total_tokens": 263,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:86231",
+        "text": "I have read most of Mr. GRIPPANDOS books and he never ceases to entertain with gripping suspense and intricate plots. The introduction of the blind officer - Vince - has put another breath of fresh air into his novels . Jack, Theo , and Vince ...can't wait for the next installment.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 227,
+          "completion_tokens": 2,
+          "total_tokens": 229,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:62514",
+        "text": "I purchased two of these to replace a set of blown out speakers I purchased second hand and the quality is great for the price",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:274968",
+        "text": "I like Mostin Flashmeister and Simon Garofalo (but not a batty), was a pupil at the school during the time the moooose aka Susan Bennett accused Michael James of the heinous crime. I was also a character witness on behalf of Michael James in court and I believe that some of my personality and attributes such as my trademark slick as brylcreem hair was added to the character of Justin Hilton. The book is excellently written and for anyone who wishes to purchase it the main characters in the book ",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 271,
+          "completion_tokens": 2,
+          "total_tokens": 273,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:343790",
+        "text": "I ordered this after it was no longer available at my local grocery store. I love it on my thick hair for when I straighten it. It keeps it straight and prevents frizzing in the wind and humidity which is hard to find. Great product",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 215,
+          "completion_tokens": 2,
+          "total_tokens": 217,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:199219",
+        "text": "I never usually take the time to write reviews but I just wanted to let everyone know how great these headphones are. You will not find anything better for your dollar. You can actually tell someone that you spent big money on them, and they would believe you after hearing them. Best value!",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 224,
+          "completion_tokens": 2,
+          "total_tokens": 226,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:75172",
+        "text": "first things first... ARGHEEAAA!!! Terrible movie!!! How can the name Harry Potter even go on this DVD???? I loves the books... and even tho the movie was pretty true 2 them... they just weren't interpreted right. I'll just say this out... all the kid actors were terrible. And if u want 2 see a good fantasy film.. thats also tru 2 the books... watch The Lord of the Rings.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 257,
+          "completion_tokens": 2,
+          "total_tokens": 259,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:302915",
+        "text": "I ordered a copy of each books from this series for our school library. Now there is never one on the shelf, when one is returned, it is quickly checked out again by another student. I have now ordered more copies. My daughters love the books. This one is really cute because it talks about Cupid and Valentines. Also Franny's Valentine poem generator is too funny.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 243,
+          "completion_tokens": 2,
+          "total_tokens": 245,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:184714",
+        "text": "I ordered this case because it stated that it would fit a Pentax Optio A20. My camera couldn't fit in it and I had to return it. Otherwise, it looks like a good case.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 210,
+          "completion_tokens": 2,
+          "total_tokens": 212,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:284680",
+        "text": "I know, what do you expect for diamond studs that are so inexpensive, right? Well, I expect them to look like a matched set, no matter how mediocre the quality. One earring was clearly smaller and narrower than the other--more of a rectangle than a square. I have resorted to wearing one in my second hole on one side only, because they look dumb as a pair.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 244,
+          "completion_tokens": 2,
+          "total_tokens": 246,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:64035",
+        "text": "Let me start out by saying I am very much a romantic, which biases me a little. So without giving anything away, I'll say that I wasn't very satisfied by the way this story wrapped up. Certain characters were made so likeable throughout the book, and certain relationships so dynamic and passionate, that I was inevitably disappointed when the plot took an abrupt turn toward the end, and cavalierly dismissed those things as fraudulent. The tacked-on happy ending wasn't happy as far as I was concer",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 271,
+          "completion_tokens": 2,
+          "total_tokens": 273,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:65183",
+        "text": "Before he burned himself out on drugs, Hunter Thompson was perhaps the best and certainly most vicious humor writer in America. Unfortunately, by the time the 1980s rolled around, Thompson had lost a few miles-an-hour off his fastball and could no longer knock 'em dead like he used to. Though you can still delight at the occasional potshot at those in power (like his description of George Bush senior as \"the mean, preppie vice president\"), overall he fails to consistently produce the kind of cut",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 273,
+          "completion_tokens": 2,
+          "total_tokens": 275,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:306145",
+        "text": "My daughter is 2 & weighs 37lbs. This seat fits very few public toilets. My daughter cries when she sits on this seat when we're out. It slips, slides & altogther does not give her the feeling of stability that she is used to at home. Most public toilets are elongated and this seat just doesn't fit properly on them.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 242,
+          "completion_tokens": 2,
+          "total_tokens": 244,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:101729",
+        "text": "YOU are lucky if you find it beacause it was release and a few time after cancelled... so a FEW of them were sold ! And B-sides on it are ...WOW! \"Never Be Free\" is one of my favorite B-side !! this is even better than \"enough is never enough\" and \"girl don't come\"!MAB",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 240,
+          "completion_tokens": 2,
+          "total_tokens": 242,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:348589",
+        "text": "I read Joanna Trollope's Daughters-in-Law and really enjoyed it so was excited to be reading another Joanna Trollope masterpiece. Unfortunately this one did nothing for me. I really wasn't interested in the characters and the multiple points of view, which I usually enjoy, in this instance just frustrated me. Nothing exciting happened and there was nothing to grab me. I kept reading hoping for a great ending that bought it all together. Again I was disapointed. I would recommend you skip this on",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 269,
+          "completion_tokens": 2,
+          "total_tokens": 271,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:50303",
+        "text": "First of all, this movie is not to be taken seriously. I saw some bad reviews and it is like some people tried too hard to get it. There is really nothing to get. It is just a good horror/comedy perfect for watching with some friends on Halloween. It is funny, gory, sexy and at many points in the film it is down right stupid but that is exactly what it is meant to be. The movie is meant to be just a Halloween laugh and I guarantee you will enjoy it if you just don't expect much to begin with. Tr",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 281,
+          "completion_tokens": 2,
+          "total_tokens": 283,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:343251",
+        "text": "the \"spaniards\" soldiers, of the X legion are always, like the Cortes, Pizarro and Frnacisco Franco soldiers, people from Spain, spanish soldiers, with litlle or none roman blood and of course the \"spanish\" roman cesars are indee of roman blood.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 225,
+          "completion_tokens": 2,
+          "total_tokens": 227,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:363317",
+        "text": "I got these for my baby shower and thought they would be great. I use the thermometer, but the nose bulb is useless. The only bulb I founfd that works are the hospital issue ones ( guard these with your life!!! ) The nail clippers are not very sharp, so they don't cut, and the medicine dropper you can get for free from most pharmacies. I would say save your money",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 249,
+          "completion_tokens": 2,
+          "total_tokens": 251,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:59033",
+        "text": "This phone is my first cell phone. For the first few months it was terrific everything i expected for the price i payed which was nothing. Three months after i bought this phone the casing fell off. I never even dropped the phone it was always in my pocket. The top of the casing fell off which revealed the antenna which falls off the phone when it is in my pocket so i can't even receive calls. I know at least five people with similar problems the bottom line is DO NOT BUY THIS PHONE.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 270,
+          "completion_tokens": 2,
+          "total_tokens": 272,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:363163",
+        "text": "Dries way too fast. I like longer working time so I can tool the joint. It shrinks ALOT, a full bead will dry to a thin film...which can't be good for long term abrasion resistance.Overall......I will never use silicon again.....this product proves why.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 225,
+          "completion_tokens": 2,
+          "total_tokens": 227,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:205440",
+        "text": "I had the pleasure of interviewing Paxton on my radio show. The group not only has talent.....but the man Paxton has a vulnerable heart of gold. Consider 'Fatherless Sons'; easily the theme song of this generation. From rock to ballads, the album runs the gamut of emotions. Emotions that are clearly reflective of the life of Paxton himself. But then THAT'S another story..........",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 243,
+          "completion_tokens": 2,
+          "total_tokens": 245,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:107039",
+        "text": "i ended up purchasing this stick locally since trying to buy it from amazon was problematic. apparently the sku is wrong?",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 2,
+          "total_tokens": 191,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:214316",
+        "text": "This album is a must have for any serious Tijuana Brass fan; however, for the casual listener, it may be a bit disappointing.There are many recognizable hits included; What Now My Love, Brasilia and This Guy's In Love With You taking the lead. A number of hidden gems are included in the lesser known pieces, such as A Banda, Flamingo, and Wade in the Water. Herb and the Gang also present interesting interpretations of My Favorite Things and Cabaret.It's not as good as the first Greatest Hits coll",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 274,
+          "completion_tokens": 2,
+          "total_tokens": 276,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:58576",
+        "text": "I liked this product, but I think it's too expensive. Just pour some juice in your seltzer water and it comes close enough.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 2,
+          "total_tokens": 197,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:76229",
+        "text": "I followed the measurements for our 55 lb boxer and got the medium. It didn't even come close to fitting. The outer material was a cheap looking fake velvet that didn't look like it would stay clean long or hold up to washing. I sent mine back, but beware, the company charges a 15% re-stocking fee and has to approve your return. Overall, a waste of money. I'm ordering a baby alpaca coat instead, much better quality and adjustable velcro tabs.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 272,
+          "completion_tokens": 2,
+          "total_tokens": 274,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:46505",
+        "text": "In Extremo is my favorite band. I really enjoyed \"Weckt die Toten\", \"Suender Ohne Zuegel\" and \"Verehrt und angespien\" and I liked this one too, but it is quite a bit different and I fear that In Extremo might sell out and become like American cookie cutter corporate music. With the previous 3 albums I mentioned, In Extremo has a huge folkish sound. This album \"Sieben\" still has bagpipes and a few traditional songs, but some tracks sounded a bit too much like ordinary American \"alternative\" music",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 285,
+          "completion_tokens": 2,
+          "total_tokens": 287,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:133078",
+        "text": "I read this book several years ago. I found it to be insightful and has some excellent pictures.What is described in the book goes against some of the \"traditional\" teachings of Aikido.It encourages you to break away from the normal confines of \"traditional\" training and develop your Aikido to a new and exciting level.It also teaches and encourages the student to ignore the trappings of the ego and a need for gratification.I have to admit I am now a student of Huw Dillon and what is described in",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 271,
+          "completion_tokens": 2,
+          "total_tokens": 273,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:134825",
+        "text": "I bought these with the hopes I could eat them at the movie theater and save myself the extra calories. I started Weight Watchers 3 months ago and you can have 7 vines for 2 points which is really good. I tasted these as soon as I got them in the mail, YUCK! They are super hard to chew, it took me 20 minutes to chew 1 bite and I thought I was going to rip a tooth out. They have a horrible waxy weird aftertaste that is really bad. My husband likes to chew on them for hours (because 1 will take yo",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 289,
+          "completion_tokens": 2,
+          "total_tokens": 291,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:88890",
+        "text": "I was struck by how beautiful the location was. I saw this in HD so I am ordering the blu-ray version. Diane Lane was terrific as always, and I enjoyed the story very much. It's a tear jerker though... a really nice \"chick flick\". Oh, and the music was great too!",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 232,
+          "completion_tokens": 2,
+          "total_tokens": 234,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:169241",
+        "text": "Sublime Gregorian chant in both Latin and comtemporary style. The arrangement of these songs are cotemplative and transforming. END",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 2,
+          "total_tokens": 192,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:16023",
+        "text": "I didn't believe it could happen, well don't bet on it, it has been done! At the fifth book the sueness started to show and by this last book it is nothing but. This book is bad, let me count the ways... nevermind I have a life and wasted several hours of it wading through the muck in this book. I'm a man so I can't be a prude, it's an oxymoron. I'm glad I'm a man too. If I were a woman I'd be raising hell about the downward spiral of morphing Anita Blake into the writers stand in from the roof ",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 302,
+          "completion_tokens": 2,
+          "total_tokens": 304,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:135137",
+        "text": "this isnt good and im right cause i said SOOOOOOOOOO",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 2,
+          "total_tokens": 181,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:283467",
+        "text": "Dr. Russell has elucidated so clearly the way in which God has intended us to eat. The three bibilical principles are easy to understand and implement. The book has helped us to change the way our family eats. As a result, we are feeling much better.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 220,
+          "completion_tokens": 2,
+          "total_tokens": 222,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:121837",
+        "text": "Well, not exactly the end, but pretty close to it. SuperS goes straight into StarS but in America, sadly, this is the furthest Sailor Moon has gotten.I really like the how this was ended. It reminded me of how the movies end. I'm not going to spoil the ending for you but trust me, if you like the SuperS series, this is a must have. There are only three episodes on this DVD but its worth every penny.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 262,
+          "completion_tokens": 2,
+          "total_tokens": 264,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:33297",
+        "text": "This great baseball movie was supposed to be released on January 30th, however, after I ordered the movie (two weeks before and being a member of Amazon Prime), I was informed the movie would not be available for another four to six weeks. Then after speaking to one of Amazon's friendly salespersons (a great new service), I was told the movie is not available at all. So I would advise anyone trying to order this movie to wait, and see if it's going to be sold at all. Too bad. Much better than th",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 279,
+          "completion_tokens": 2,
+          "total_tokens": 281,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:73622",
+        "text": "I found this volume of the Women's Murder Club. The story contained two completely unrelated mysteries, the first of which was solved with little circumstance or explanation about 3/4 of the way through. The second mystery was solved in the last chapter with very little explanation. I was quite disappointed with the whole thing.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 230,
+          "completion_tokens": 2,
+          "total_tokens": 232,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:344606",
+        "text": "Any but the staunchest, most purist fans of the series are pretty much guaranteed to enjoy the film. Though it does play a bit more like 'The Further Adventures of Mulder and Scully', it is very well written, very well acted, and at times, very poignant; I honestly don't feel it promised anything it didn't deliver. As far as series that have crossed over to the big screen go, I would put it in the same league as 'Serenity', and If you missed it in theaters in light of all the questionable review",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 279,
+          "completion_tokens": 2,
+          "total_tokens": 281,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:306115",
+        "text": "I bought this filter for my 2001 VW Golf TDI. I've used other brands but nothing is as good of quality as this Mann filter. It fits perfect and is made in Germany. I noticed a huge difference in the quality of the air in the cabin. I no longer had any odors coming in from the outside. The air was much more fresh smelling due to the activated charcoal in the filter.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 251,
+          "completion_tokens": 2,
+          "total_tokens": 253,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:125401",
+        "text": "Replacing sealed beams on my 1991 Jeep Cherokee for these sexy H4 Non Sealed Hella Housings. These should be a huge improvement over the old ones along with heavy duty wire harness and HELLA Bulbs.Worth the small price for the huge improvement in being able to see at night!Will update once they are installed.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 235,
+          "completion_tokens": 2,
+          "total_tokens": 237,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:302499",
+        "text": "I have bought three of these over time.. the first one broke, but only after multiple falls. It is very usable, I will buy another one in the future if my current device ever breaks. There is no light, but I don't need to read it in the dark. I mainly view it in the mornings when getting the kids out the door. For more complicated needs, you can download the weather app on your phone.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 254,
+          "completion_tokens": 2,
+          "total_tokens": 256,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:84930",
+        "text": "This book barely serves as an introduction to warm glass. I found it way too simple, shallow, and not worth more than $15. All the information in this book (and more) can be obtained from warm glass internet sites.I read it in less than 2 hours and was left wanting more in-depth information on techniques, kilns, mold making, grinding, etc.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 245,
+          "completion_tokens": 2,
+          "total_tokens": 247,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:305975",
+        "text": "This is a readable and generally interesting book about some of one rock critic's favorite artists, but for reasons cited in previous customer reviews, as a history of \"psychedelic\" music it is terribly biased and incomplete. In his introduction the author says \"Like any history, this one is subjective.\" Well, yes, but real historians strive for objectivity nonetheless, and while there will always be differing interpretations of past events, particularly in histories of art forms, it is not that",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 261,
+          "completion_tokens": 2,
+          "total_tokens": 263,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:74843",
+        "text": "the book is put together in a very easy reading format. I would recomend it to anyone for a study guide.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 2,
+          "total_tokens": 191,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:366397",
+        "text": "I bought this item on June 2010 from amazon.comIt was Easy to install and program, just follow the instruction.Everything seems ok, except that it's completely dead now, after works for only 4 months...",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 215,
+          "completion_tokens": 2,
+          "total_tokens": 217,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:58103",
+        "text": "Armstrong does a good job of showing the history of Jerusalem and how the religions of Judaism, Christianity, and Islam came to view the city as holy ground. It does give insight into the mid east situation today. That said, Armstrong writes from a liberal (non-faith) point of view. I think this leads her [writing] to have certain prejudices in history and the way she views these religions.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 247,
+          "completion_tokens": 2,
+          "total_tokens": 249,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:16760",
+        "text": "I've been so frustrated with this book that I finally decided to write my first review. It's incredibly hard to read due to the ambiguities and laughable inaccuracies; and this is the \"revised\" copy. I went to the errata link and found that even the most obvious problems were not addressed. For example, there is 3 line code snippet on page 46 dealing with event handlers that was \"corrected\" and the revision on the first statement invalidated the third. The review questions often cover topics out",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 271,
+          "completion_tokens": 2,
+          "total_tokens": 273,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:36901",
+        "text": "I thought this was a great book to read.it is one of those books where you can't put it down once you,be started.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 196,
+          "completion_tokens": 2,
+          "total_tokens": 198,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:15685",
+        "text": "Brilliant story. I bought Wrong Trousers for my 3 years old daughter. She usually laughs when watching other cartoons but not as much as when she watches this one. What I like about Wrong Trousers is it makes her think and she would ask me many thoughtful questions about characters.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 225,
+          "completion_tokens": 2,
+          "total_tokens": 227,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:368741",
+        "text": "Thomas has created a marvelous cast of characters with Llewelyn, Barker, the manservant Mac, French chef Dummolard, and even the feisty Pekinese Harm. The sense of time and place of Victorian England, taking us from elegant drawing room to the Jewish ghetto and the back alleys of London add richness to the story. Because the story is told from Thomas' point of view, you share a bit of his frustration from being kept in the dark by Barker. This does make the ending seem rather abrupt. But that's ",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 277,
+          "completion_tokens": 2,
+          "total_tokens": 279,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:254850",
+        "text": "Also if the air in your home is especially dry, these help greatly since you're re- breathing a small amount of moist air, you don't notice the dryness of the room air. Works for me!",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 210,
+          "completion_tokens": 2,
+          "total_tokens": 212,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:225493",
+        "text": "Great books to read. You can't wait to see how things turn out. The characters are lovable and you want to take their journey with them.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 197,
+          "completion_tokens": 2,
+          "total_tokens": 199,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:238468",
+        "text": "I am sorry to say that I am very disappointed in the cost and the shipping technique. I received a very small flat plastic tube with very little oil in it, one was broke due to the way it was packed. Nothing like the picture and for the price of the item I was shocked!! Paying $5.00+ for shipping and handling on an item that small and got broken in the process very disappointed indeed!! Be warned this is a very small packet of lube and will only maybe lube your treadmill once. I do know what a h",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 276,
+          "completion_tokens": 2,
+          "total_tokens": 278,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:365975",
+        "text": "It's a compelling read - it pulls you along and along, through all the historic overkill and forsoothing and then... fails to deliver the scenes in which is would become worth it. So ultimately it drives you mad and you want to throw it in the fire at the end.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 224,
+          "completion_tokens": 2,
+          "total_tokens": 226,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:373530",
+        "text": "Really and truly all i get from this book is \"we can make money from the other side of the coin\"Little author research done here. All it gives is the \"no it's not, yes it is\" arguement.3 word summarise. WASTE OF TIME",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 221,
+          "completion_tokens": 2,
+          "total_tokens": 223,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:43775",
+        "text": "These movies were both good sci-fi/ action/ horror movies that are still inferior to the Blade trilogy. So if you want to have the best sci-fi/ horror movies of the 2, Blade's better. If you want to have the classic, check out the Alien Quadrilogy, but if you just want to have some fun, buy this set. They're both good, solid movies with good suspense and great action and special effects.Resident Evil (# 1) is about a group of soldiers that must destroy a virus before it has a deadly effect on th",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 285,
+          "completion_tokens": 2,
+          "total_tokens": 287,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:21664",
+        "text": "I have the cassette tape of Bad and had decided it was time to purchase the CD. I love listening to music and it so happens this CD is \"BAD.\"",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 199,
+          "completion_tokens": 2,
+          "total_tokens": 201,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:13791",
+        "text": "abnother american idol reject who had his 15 minutes of fame and is now a hasbeen.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 2,
+          "total_tokens": 190,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:261250",
+        "text": "Very light reading which is interesting if u r just starting out on sociology stuff. The thing abt this 10 yr old book is that u should think how it applies to the Now, especially in a global playground. Use it as a spark that pushes u to think further. Horrible cover though. Looks like a lame self-help book. But fun stuff to read.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 243,
+          "completion_tokens": 2,
+          "total_tokens": 245,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:396172",
+        "text": "I've been into smooth jazz for awhile and this was certainly something different. The pop element here is definitely stronger than any other smooth jazz I've ever heard. This is smooth, easy-on-the-ears pop/jazz and Mindi's crisp, light sax works perfectly into the grooves. The reason it gets 3.5 stars from me is simply the fact that I only liked about 5 songs on this CD, but the ones I do like are really great. Just let me say if you think Dave Koz and the like is too poppy you most likely won'",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 286,
+          "completion_tokens": 2,
+          "total_tokens": 288,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:51432",
+        "text": "I don't recommend this camera at all... I bought this camera for my vacation but the shot button doesn't seem to work everytime. It seems like the camera is taking a long time of trying to focus (especially outdoor!) and that takes me out of many chances for wonderful pictures. Also, I only used it for 5 rolls of film so far(I will return it tomorrow, no more), and there's already 1 roll got stuck and I have to bring to the camera store to recover my pictures...it's really a horrible experience.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 281,
+          "completion_tokens": 2,
+          "total_tokens": 283,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:394678",
+        "text": "I searched for vegetarian crockpot cookbooks in the Amazon search bar. This book was fifth on the list and got the best reviews. It didn't occur to me that it might not be a slow cooker cookbook. It is not.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 213,
+          "completion_tokens": 2,
+          "total_tokens": 215,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:195488",
+        "text": "Very good and extremely helpful when creating players, but was hoping that the keyboard would be a little more fancy, more controls on it so you don't have to go back and forth from keyboard to controller. Incidentally, Logitech has a version of this where this keyboard sits in a frame that has the controls of a ps2 controller. The keyboard is removable, and it's actually this very keyboard. So if that type of efficiency or convenience is what you're looking for, search for their combination key",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 268,
+          "completion_tokens": 2,
+          "total_tokens": 270,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:367418",
+        "text": "Dr. House is just remaining his character. Either you like him or dis-like him. In his mind, there is only black and white, straight forward. Whether he hurts or cures the people, he is authentic. I love this 3rd series, as much as I did the first two series...",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 229,
+          "completion_tokens": 2,
+          "total_tokens": 231,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:77299",
+        "text": "I'm giving up after one chapter. Most of the 20 questions at the end of the first chapter were badly written - half of the answers given were wrong. Who was the proofreader for this book?!",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 210,
+          "completion_tokens": 2,
+          "total_tokens": 212,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:225709",
+        "text": "I was hoping to have the feel of Age of Empires or the Total War series. It was not close to either one as it is much more centered on simply building a civilization.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 202,
+          "completion_tokens": 2,
+          "total_tokens": 204,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:129820",
+        "text": "The book is SORRY and I'm SORRY I wasted my money on it. It's like a bad comedian that stoops to explicit dirty jokes and cussing to be funny - but he's not - he's just gross. It's that kind of sloppy fiction that relies on inhuman grit that isn't \"reality\" as professed by some, but a sorry world of sorry people with no real hero's that could ever drag that world from the slime. I have NO desire to visit or read past page 50. In the words of FrasierCrane, \"Pardon me while I go poke out my mind's",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 302,
+          "completion_tokens": 2,
+          "total_tokens": 304,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:125677",
+        "text": "It was really witty and entertaining. I appreciate that it can be watched by several different age groups without any trashiness to attract so called \"adult\" audience. Good for kids and adults.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 204,
+          "completion_tokens": 2,
+          "total_tokens": 206,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:178823",
+        "text": "\"All Fly Home\" by Al Jarreau, is a masterpiece to say the least. Al Jarreau is a master of song, story telling and passion. If you are interested in true interpretation, and an artisitic soul, check out \"All Fly Home\".IMC",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 220,
+          "completion_tokens": 2,
+          "total_tokens": 222,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:235276",
+        "text": "For the price, very good. but be sure to get them for under 60 dollars, cuz theyre definitely not worth 80 dollars. These were OK.. i really love how logitech uses the metal stands, theyre so versatile! i can put them anywhere, i put one on my closet, clamping it on the top of the sliding door, and i hung them from my desk, and from my bed and from walls.however, these speakers werent very strong. And then strangely, they broke within 3 months of me having them. Very very very strange, the blue ",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 286,
+          "completion_tokens": 2,
+          "total_tokens": 288,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:292173",
+        "text": "If you are looking for something different to give your childs teacher, try this book. Have your child dedicate the book to her teacher and in turn, the whole class gets to enjoy the book. It's something different that our teachers appreciated. Fun for all.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 220,
+          "completion_tokens": 2,
+          "total_tokens": 222,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:133196",
+        "text": "Interesting movie...good acting from the actors...moving story...you will enjoy the plot as it unfolds. The movie is a classic...with powerful performances.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 197,
+          "completion_tokens": 2,
+          "total_tokens": 199,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:282625",
+        "text": "These bulbs are hard to find, and Amazon prices were the best anywhere. These bulbs last for years and support a specialized lamp we purchased that provides great desk lighting, for reading small print.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 204,
+          "completion_tokens": 2,
+          "total_tokens": 206,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:182492",
+        "text": "Several months ago, I purchased a promo copy of this disc for $8. As with other promotional CD's I have purchased, I wasn't expecting much more than two or three listenable tracks. Too my surprise, this turned out to be an excellent disc. All 13 tracks feature Yusef co-writing all lyrics, performing vocals, acoustic or resonator guitar and an occassional rythmic foot stomp. fans of Guy Davis, Keb Mo' and/or Alvin Youngblood Hart's \"Big Mamma's Door\" should sit up and take note. This guy will be ",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 290,
+          "completion_tokens": 2,
+          "total_tokens": 292,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:124822",
+        "text": "Great condition and one of TV's greatest mini-series.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 2,
+          "total_tokens": 181,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:137390",
+        "text": "A lot of DC games are at their best in two player mode...not this one. Hydro Thunder is a game you can play by yourself and have the most fun. In two player mode, the boats move too slow...it gets annoying. But if you intend on playing this by yourself, buy it. It'll entertain you for hours.The game does get a little bit frustrating at times, but then again the point of video games is to provide a challenge. When you get to the point of throwing the controller, it's best to turn this game off. O",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 283,
+          "completion_tokens": 2,
+          "total_tokens": 285,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:318628",
+        "text": "This book is a must have for all die-hard insect fanatics. A triumph",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:309514",
+        "text": "Possibly, my expectations were too high. Lots of friends recommended the book in enthusiastic terms: I quite liked it, it's nice, it's pleasant, it's really interesting but I hoped for more. It certainly is a very curious booklet (pun intended)",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 221,
+          "completion_tokens": 2,
+          "total_tokens": 223,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:3098",
+        "text": "It did little more than power a death star, so I returned it to the Earth forces... DO NOT BUY!",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 2,
+          "total_tokens": 191,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:109127",
+        "text": "Wildcats is an interesting movie although not very believeable. It was intertaining enough, I always enjoy Goldie Hawn in her movies.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 194,
+          "completion_tokens": 2,
+          "total_tokens": 196,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:228512",
+        "text": "but not a book to learn about goldfish. A nice gift book for someone who has goldfish though.",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 2,
+          "total_tokens": 188,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:50247",
+        "text": "I really get off on their smooth, mellow sound, and the poetic lyrics. Radiohead is gifted at establishing their social perspective without being in your face about it. Not that they are hiding anything...",
+        "label": "Positive",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 206,
+          "completion_tokens": 2,
+          "total_tokens": 208,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:16016",
+        "text": "I like so many here have been a die hard fan since Guilty Pleasures and have \"stuck\" with it through all the new books despite their declining quality. This book is just another in the past 3-4 where her once great plots get lost in pages upon pages of repetitive porn. Even the vocabulary she uses to describe these \"erotica\" scenes is recycled. She has reduced once complex male figures into 2-dimensional (or less) adoring sex slaves or sulky child figures.Her main character Anita Blake has gone ",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 276,
+          "completion_tokens": 2,
+          "total_tokens": 278,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:119178",
+        "text": "I ordered the two-toned backpack, thinking it would be in the pretty beige/gray depicted in the photo. Instead, it arrived in an ugly gunmetal gray with the company logo--ME--stamped all over it in black. It was hideous. The backpack looked very functional, but if you're buying this backpack in this color combo, I'd proceed with caution.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 244,
+          "completion_tokens": 2,
+          "total_tokens": 246,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:386484",
+        "text": "Excelletn night vision capabilities, but it doesn't work well through even a couple of walls with out a lot of static.The pan and tilt feature works well.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 201,
+          "completion_tokens": 2,
+          "total_tokens": 203,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:198215",
+        "text": "It was necessary for me to give this book only two stars. This was a nice enough story. However, the author really needed a twist at the end. I could tell halfway through the book where the story was headed. For the people surprised by the ending, you all must be living in caves...on Mars! This book has been around for sixty years! Everyone knows before the opening credits the Titanic sinks at the end and \"Rosebud\" is the sleigh. Who didn't foresee the 22120 12518 did it. I hope this has been a ",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 288,
+          "completion_tokens": 2,
+          "total_tokens": 290,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:95875",
+        "text": "I bought this seat because Consumer Reports recommended it. However, apparently nobody at Consumer Reports has children because if they did they would not approve of this seat. It's difficult to install (which could be due to the seats in our SUV), it is too hard to line up the buckle to snap it in (who would design such a buckle?!? And that's when our daughter is sitting patiently- I can't imagine if she were throwing a fit or squirming around), and it's impossible to tighten the straps. We are",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 276,
+          "completion_tokens": 2,
+          "total_tokens": 278,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:150857",
+        "text": "Saw the movie a couple days ago on Netflix. The puppets were really creepy looking. I would not buy this video for young children. The puppets were really ugly and uninteresting to watch. Also my kid didn't stay longer than 2 minutes to watch. I just fast forward most of the movie to see what was happening. Definitely don't understand how this won an academy award. I did not enjoy it at all! Would not recommend.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 257,
+          "completion_tokens": 2,
+          "total_tokens": 259,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:139323",
+        "text": "The information in the book might be reasonable, but the author is grating. He comes across as very proud of himself, I found it difficult to read just for the style.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 201,
+          "completion_tokens": 2,
+          "total_tokens": 203,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:151101",
+        "text": "I purchased this item on sale and was so excited. The first one I received had a defective bobbin case and upper thread tension. Sent it back for a replacement. The replacement had a crooked extension table, a broken walking foot, and a defective spool pin (the spool FLEW off the machine when threading the bobbin). So I've returned the second w/o asking for another replacement. If this machine works out for you that is great. Just thought I should let prospective buyers know what I experienced. ",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 271,
+          "completion_tokens": 2,
+          "total_tokens": 273,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:399487",
+        "text": "I am planning a home studio approx. 12X15 (180sf) in space. This book on building a ceramic studio is a lovely overview and picture book of several professional studios in southern climes, which I am not in and ranged size from 375sf to 5,000sf. Also, it was advertised on Amazon.com as retailing for $144.67, but I bought a used copy for $29.00 and feeling pretty good about the savings. It is printed right on the interior of the book jacket that the publisher's retail price is $24.95.This is not ",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 306,
+          "completion_tokens": 2,
+          "total_tokens": 308,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:82342",
+        "text": "26-Port Gigabit Switch? I thought it was a great deal until I received it and found out that it's really a TWO-port Gigabit switch with 24 slower 10/100 ports! That's misleading.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 218,
+          "completion_tokens": 2,
+          "total_tokens": 220,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:138159",
+        "text": "I've been a fan of the Globe Trekker series, and I always liked Megan McCormick. However, this video was disappointing. There isn't a logical narrative to this video. As others have complained, having two hosts didn't work.What does it say when I forgot I owned this video until I stumbled across it?It didn't offer me surprises or compelling reasons to visit a place that hasn't been better covered by others like Rick Steves.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 262,
+          "completion_tokens": 2,
+          "total_tokens": 264,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "amazon:evolution:amazon_test:53321",
+        "text": "The book feels like Farley is trying too hard too impress, instead of to truly educate. A few good insights, but buried beneath the weight of all those self-important words.",
+        "label": "Negative",
+        "domain": "amazon",
+        "split": "amazon_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 202,
+          "completion_tokens": 2,
+          "total_tokens": 204,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5570",
+        "text": "George Soros&other big-money liberals funding H.s losing pres. bid began meeting in Wash. how to use their cash to fight  Trump, POLITICO",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 200,
+          "completion_tokens": 2,
+          "total_tokens": 202,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:12105",
+        "text": "When you wake up sick asf after getting to turnt on thanksgiving 🦃🔪",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:2796",
+        "text": "New Data On Israeli Offensive On Gaza Shows Victims Were Overwhelmingly Civilian #gaza #palestine #israel #BDS",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 2,
+          "total_tokens": 194,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5869",
+        "text": ".@JoyAnnReid @user \"Grab them by the Medicare. Grab them by the overtime. Grab them by the Social Security\". We'll see if it's funny.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 204,
+          "completion_tokens": 2,
+          "total_tokens": 206,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:7754",
+        "text": "We've got photos from the #NBAwards red carpet on our website.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:4823",
+        "text": "#ThankYouObama for creating the strongest @user in almost a century and electing @user",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 184,
+          "completion_tokens": 2,
+          "total_tokens": 186,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:9597",
+        "text": "Besieged #Aleppo is witnessing massacres eday & it getting worse day by day Things are drifting into hell#Syria",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 2,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:279",
+        "text": "@user and @user desperately trying to create brexit anxiety. Best to ignore mainstream media and laugh them off for what they are.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 2,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5233",
+        "text": ". @user are fake Putin oppo - a Kremlin \"Active Measure.\" Its aim: influence behavior, enabling manipulat…",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:3966",
+        "text": "@user It's not okay to ignore animal testing just because it's your opinion that it doesn't matter.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5935",
+        "text": "@user @user Except on conservative issues (like Marcos burial/presid'l history), id say @user , Ka Paeng, & leftists in govt",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 199,
+          "completion_tokens": 2,
+          "total_tokens": 201,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:9303",
+        "text": "@user @user deplorables Jill stein has been getting money deposits by Sorros at 4am daily to steal election",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:8345",
+        "text": "@user Walker will win a Cy Young.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 175,
+          "completion_tokens": 2,
+          "total_tokens": 177,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:6977",
+        "text": "Nigel Farage plans to move to USA. I thought Trump was against allowing \"bad hombres\" into America ...",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 2,
+          "total_tokens": 190,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:11306",
+        "text": "Drone Strikes in Pakistan have killed or injured over 1000 people during @user presidency, many children. Sad.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:9249",
+        "text": "#Eurozone Ireland reunifies, why can't I? (Praise Kim Jong-un) #SydMUN16",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 2,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5355",
+        "text": "As Soon As Mike Pence Posted This Photo, We Knew There Was Something Terribly Wrong. Do You See It?",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 2,
+          "total_tokens": 192,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5852",
+        "text": "The latest The Deep learning Daily! Thanks to @user @user #deeplearning #datascience",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 2,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:3360",
+        "text": "Interesting read.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 169,
+          "completion_tokens": 2,
+          "total_tokens": 171,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:7513",
+        "text": "L L L #Entertainment #Buzz ZAC EFRON HANDSOME BARECHESTED BEEFCAKE HUNK CANDID PHOTOGRAPH #eBay……",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 198,
+          "completion_tokens": 2,
+          "total_tokens": 200,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:1367",
+        "text": "@user @user Yeah you got me <sarcasm>. I guess it's about equal right? Black riots, White riots? Anti-Trump = Intolerant.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 202,
+          "completion_tokens": 2,
+          "total_tokens": 204,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:11912",
+        "text": "it's a bob dylan kinda night 🎧",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 2,
+          "total_tokens": 179,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:8181",
+        "text": "Tonight was one of the coolest nights of my life #jazz @user @user",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:8728",
+        "text": "@user @user @user He's already doing it. Funds Black Lives Matter;funds anti-Trump riots.Ultimate aim, global government",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 2,
+          "total_tokens": 197,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5941",
+        "text": "Trump is not draining the swamp. His cabinet appointees are swamp dwellers.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 2,
+          "total_tokens": 182,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:6285",
+        "text": "JAMES HARDEN FOR MVP! 🤘🏾🚀🏀#NBAwards #HoustonRockets",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 184,
+          "completion_tokens": 2,
+          "total_tokens": 186,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:3104",
+        "text": "if you're upset about trump taking that phone call, you're gonna be absolutely livid when you find out about obama's drone strikes",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 196,
+          "completion_tokens": 2,
+          "total_tokens": 198,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:10998",
+        "text": "my health also relies on #Obamacare which is why i will oppose #trump & #gop til my last breath.smh, lady, at yr…",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 199,
+          "completion_tokens": 2,
+          "total_tokens": 201,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:503",
+        "text": "Remarkable. Expert who investigated death of Litvinenko 'killed himself' after trip to Russia @user",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 2,
+          "total_tokens": 190,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:10537",
+        "text": "Doesn't the tree look like a lung? We breathe their air all the time! #tree #britishpilgrimage #jerusalem",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 194,
+          "completion_tokens": 2,
+          "total_tokens": 196,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:7786",
+        "text": "Kim Fat Fat Fat hahaha'Kim Fatty The Third' No More: China Reportedly Censors Mockery Of Kim Jong Un",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:9218",
+        "text": "RT @user They are literally doing the Nazi thing, @user Stop. Saying. Alt-Right.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 2,
+          "total_tokens": 189,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:7008",
+        "text": "Cristiano Ronaldo will always and forever be the loml",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 2,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:11941",
+        "text": "@user the alt right (i.e. what supremacists, fascists, nazis, racists, things, etc.) just make numbers up to feed the hate",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 201,
+          "completion_tokens": 2,
+          "total_tokens": 203,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:7073",
+        "text": "such sweet boys, don't you agree pope francis...you demonic fuck!",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:3747",
+        "text": "@user after all that embargo Cuba still remains a nation? WoW. Cuba has survived and so will North Korea.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 2,
+          "total_tokens": 191,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:9893",
+        "text": "OK it's Friday, time for some end of the week fun. Try the #mannequinchallenge & strike a pose…",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 194,
+          "completion_tokens": 2,
+          "total_tokens": 196,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:8699",
+        "text": "2 Episodes of Westworld down. 8 to go.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 2,
+          "total_tokens": 181,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:3521",
+        "text": "@user @user Currently is not across rez at any point + 92 ft below river bed.  Natives being used by anti-fossil fuels agenda.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 200,
+          "completion_tokens": 2,
+          "total_tokens": 202,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5877",
+        "text": "@user @user Where did you see Jimmy to get his autograph? Meeting Bob Dylan? Way cool!",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 2,
+          "total_tokens": 189,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:4337",
+        "text": "MILLIONS Are Sharing What Tommy Hilfiger Just Did For Melania Trump! Liberals Can't Stand It!",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 2,
+          "total_tokens": 190,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:1041",
+        "text": "@user @user soooo nice 😍",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 173,
+          "completion_tokens": 2,
+          "total_tokens": 175,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:7671",
+        "text": "Palliative care doctors warn Victoria against legalising euthanasiaPeople want choice let them#auspolhttps://t.co/dOxlOndS92 via @user",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 201,
+          "completion_tokens": 2,
+          "total_tokens": 203,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:731",
+        "text": "One thing we're learning about Trump is that his train of thought rarely runs on a single track, writes Ron Elving",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:2962",
+        "text": "The #NBAwards Fiction panel is about to begin. #MiamiBookFair2016",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 2,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:9610",
+        "text": "#ThankYouObama #thankyouJesus May God Bless the Obamas",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 2,
+          "total_tokens": 182,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:43",
+        "text": "Wow - the world as we know it is slowly turning upside down: Microsoft joins the Linux Foundation. Good news I supp…",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5431",
+        "text": "Hopefully Venezuelans free themselves of Maduro now that Fidel is dead so they can eat and live with dignity",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 2,
+          "total_tokens": 188,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:4179",
+        "text": "@user Persona 5 is the only one I'll preorder without hesitation. I may never play another Tales game after Zestiria. Utter doo doo.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 199,
+          "completion_tokens": 2,
+          "total_tokens": 201,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:7092",
+        "text": "Imma miss Obama 😭😭 #ThankYouObama",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 2,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:6484",
+        "text": "Easy week for the huskers learning the playbook this week, slant, deep fade very creative",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 184,
+          "completion_tokens": 2,
+          "total_tokens": 186,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:9513",
+        "text": "So sad for Tim Duncan said, We played through it.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 2,
+          "total_tokens": 180,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:11290",
+        "text": "It was really fantastic *-* #FantasticBeasts",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 2,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:6268",
+        "text": "'We have lost everything': Syrians return to ravaged Aleppo: (from @user",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5369",
+        "text": "Retweeted Lost In History (@HistoryToLearn):Muhammad Ali hugs Pelé at his goodbye match. He said: \"My friend....",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 194,
+          "completion_tokens": 2,
+          "total_tokens": 196,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:8491",
+        "text": "Historical ignorance largely to blame for white supremacists' new makeover, writes @user Important read:",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 2,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:4356",
+        "text": "Look at Usher and this fancy footwork #ThankYouObama",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 2,
+          "total_tokens": 180,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:3657",
+        "text": "@user The same media that hides from the truth about the Clinton Foundation...",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 2,
+          "total_tokens": 183,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:9790",
+        "text": "Ariana Grande KIIS FM Yours Truly CD listening party in Burbank #ArianaGrande",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 2,
+          "total_tokens": 184,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:9061",
+        "text": "@user Have a listen, these are the feelings of the deplorables. You didn't hear us during the campaign when…",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 2,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:1643",
+        "text": "#Turkey #Yemen Oil down on strong dollar, OPEC uncertainty",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 2,
+          "total_tokens": 181,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:2279",
+        "text": "Cristiano Ronaldo u won the heart <3",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 174,
+          "completion_tokens": 2,
+          "total_tokens": 176,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:10059",
+        "text": "2 students Haifa arrested: #crime #HAMAS. 3 helicoptersof #Greece #help, #Cyprus, #Italy, #Turkey, #Russia sent helicopters to help #Israel.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 206,
+          "completion_tokens": 2,
+          "total_tokens": 208,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:543",
+        "text": "The externalities when Linux Foundation joins #microsoft GNUOpponents of #swpatsVictims of Microsoft's patent extortion campaignTruth",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 2,
+          "total_tokens": 194,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:1409",
+        "text": "@user Thank you for this =)",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 173,
+          "completion_tokens": 2,
+          "total_tokens": 175,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:4885",
+        "text": "One splendid view inspires 15 painters of #Jerusalem via @user #art #painting",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 2,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:4000",
+        "text": "Message @user maybE a snakey little strut, biblically with stick but can b trusted",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 2,
+          "total_tokens": 189,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:1270",
+        "text": "i made cauliflower steaks and they were great why is vegetarianism so good",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 2,
+          "total_tokens": 182,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5048",
+        "text": "@user I LOVE #THISISUS great show/concept 😊😊😊😊 you are a fantastic actor! #armywives #ThePeopleVsOJSimpson and now THIS 🙌⭐👌",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 204,
+          "completion_tokens": 2,
+          "total_tokens": 206,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:10119",
+        "text": "I try and avoid being preachy to other people about being vegetarian, so it's really annoying when people trash veg…",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:52",
+        "text": "#Hatchimals are shite",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 173,
+          "completion_tokens": 2,
+          "total_tokens": 175,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:3081",
+        "text": "On my way to the @user #youth conference #up2youth 🌍👫 very excited to create a better #world for tomorrow! #dgvn…",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 198,
+          "completion_tokens": 2,
+          "total_tokens": 200,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:3636",
+        "text": "@user @user The Tribe has LEGAL standing from the Treaty of 1851. The Army Corps has no BUSINESS working for fossil fuels",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 2,
+          "total_tokens": 197,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:7580",
+        "text": "COPS ARE BEING ASSASSINATED RIGHT AND LEFT@georgesoros gives $70M TO FUND #BlackLivesMatter TERRORISMyet @user BLAMES THE INTERNET",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 205,
+          "completion_tokens": 2,
+          "total_tokens": 207,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:2877",
+        "text": "@user @user @user You guys can literally only post negative things about him. Oh such open minded liberals🙃",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 2,
+          "total_tokens": 191,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5909",
+        "text": "#FREE #Uber ride (up to $20). Sign up using this #UberPromo link:",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 2,
+          "total_tokens": 189,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:2111",
+        "text": "@user @user bring verlander, he'd be great on the Red Sox.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 184,
+          "completion_tokens": 2,
+          "total_tokens": 186,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:11767",
+        "text": "@user @user @user We must unite & fight to prevent changes to Medicare & Social Security. These are good programs!",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 2,
+          "total_tokens": 193,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:519",
+        "text": "@user HEY DUCK WHAT ARE YOU TALKING ABOUT MADURO AND tHE BOLIVARIAN REVOLUTION AHH COCKSUCKER?? GO TO GIVE ASS IN PARK AVENUE..EVERYDAY",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 208,
+          "completion_tokens": 2,
+          "total_tokens": 210,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:2557",
+        "text": "Awesome article!",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 169,
+          "completion_tokens": 2,
+          "total_tokens": 171,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:6000",
+        "text": "@user This bitch is retarded. Any intelligent person w/ a degree will tell you fossil fuels should be replace…",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 2,
+          "total_tokens": 191,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:2942",
+        "text": "@user Obama Admin: Feds hope to drill Arctic Ocean, despite climate change, oil spill risks",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 2,
+          "total_tokens": 188,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:11474",
+        "text": "Please RETWEET as much as u can! Americans for the XII Amendment #UniteBlue #BlueUnited",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 2,
+          "total_tokens": 190,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:8255",
+        "text": "@user @user @user Then, all along, their plan was to get rightists into power? torpedoeing their cherished globalism",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 195,
+          "completion_tokens": 2,
+          "total_tokens": 197,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:2281",
+        "text": "I liked a @user video from @user TUTORIAL de BAILE \"Vente Pa'ca\" de Ricky Martin ft. Maluma",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 194,
+          "completion_tokens": 2,
+          "total_tokens": 196,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:6060",
+        "text": "@user @user stop with you media lies about President Donald Trump. We should protest your lies.",
+        "label": "Negative",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 2,
+          "total_tokens": 188,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:1484",
+        "text": "@user @user haha! alright.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 174,
+          "completion_tokens": 2,
+          "total_tokens": 176,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:11437",
+        "text": "I'm fiending to satisfy my @user / potter  fix by seeing Fantastic Beasts and Where to Find Them this weekend 💯! #FantasticBeasts",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 198,
+          "completion_tokens": 2,
+          "total_tokens": 200,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:1998",
+        "text": "it's time! #fantasticbeasts 👌",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 2,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:10302",
+        "text": "Why dogs love Bob Dylan?",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 172,
+          "completion_tokens": 2,
+          "total_tokens": 174,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:10426",
+        "text": "#FantasticBeasts as brought to you by Fantastic Beasts stuffed mystical animals, found in the JK Rowling unlimited supply of merch store.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 2,
+          "total_tokens": 194,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:11954",
+        "text": "@user just in time for the long weekend. Happy Thanksgiving from Ohio.",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 2,
+          "total_tokens": 183,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:8144",
+        "text": "CLASSICS ROOTS. #ThankYouObama",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 175,
+          "completion_tokens": 2,
+          "total_tokens": 177,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:4780",
+        "text": "#GAMES: PlayStation VR: Top 10 Games, Google Earth VR verf&uuml;gbar &amp;... #playstation #sony",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 197,
+          "completion_tokens": 2,
+          "total_tokens": 199,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:7419",
+        "text": "David Blaine is so fucking awesome. You just can't watch his tricks without the feeling that everything inside you is shrank. @user",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 2,
+          "total_tokens": 195,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      },
+      {
+        "id": "tweets:evolution:tweets_test:5193",
+        "text": "#NationalFastFoodDay ? Samosas r gr8. Ever tried #chicken and #cheese?https://t.co/1BEuhkdcdJ  @user",
+        "label": "Positive",
+        "domain": "tweets",
+        "split": "tweets_test",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 202,
+          "completion_tokens": 2,
+          "total_tokens": 204,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          }
+        }
+      }
+    ]
+  }
+}

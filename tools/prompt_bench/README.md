@@ -1,5 +1,80 @@
 **Controlled prompt-optimization pilot**
 
+**GEPA / EvoPrompt / AdaEvolve pilot (October 17):** `evolution_pilot.py`
+compares official GEPA 0.1.4, the repository's EvoPrompt-lite, and an AdaEvolve
+prompt adapter on `gemma4:31b-cloud`, alongside the base prompt. EvoPrompt-lite
+is not the reference EvoPrompt GA/DE implementation. The AdaEvolve adapter
+uses SkyDiscover's actual database, adaptive island scheduling, archive,
+context builder, and paradigm generator, with a custom execution loop that
+routes every model request through the existing budgeted transport. It never
+executes generated code. Its upstream revision is pinned to
+`0d932b690670a7e544388ad362e9876c8bd256a0`.
+
+The approved scope is one search seed per method and **4,000 persistent model
+attempts total**, including retries and restarts. Each search gets 768 distinct
+prompt/example evaluations and 24 proposal calls, including meta-guidance;
+base training and validation scores count against each method's allowance.
+Classification uses 16 output tokens; all proposals use 2,048. Equal call caps
+do not imply equal token costs. The maximum planned successful workload is
+3,656 calls before cache savings, leaving 344 attempts for failures/retries.
+
+Fresh balanced SST-2 training/selection/confirmation/final sets have 64 examples
+each; Amazon and tweet final sets have 96 each. Source sampling uses the
+official SST-2 training pool with at least 12 words, since previous pilots
+exposed much of official validation. Normalized texts and shared eight-word
+spans from earlier manifests/logs are excluded, also across current splits.
+Winners use full source selection accuracy, then prefer the base on ties,
+then shorter prompts. All three winners freeze before held-out access.
+Confirmation measures generalization only; it never changes the winners.
+Final targets never guide proposals or selection. The base remains the default.
+
+SkyDiscover's default migration interval (15) and island-spawn cooldown (30)
+may exceed this small pilot's completed iterations. This tests its bounded
+prompt adapter, not the paper's full long-running program-discovery setup.
+Its default adaptive exploration, UCB scheduling, archive, and meta-guidance
+remain enabled. The search artifact records whether meta-guidance actually ran.
+
+To reproduce the dependency checkout (use a fresh directory if it exists):
+
+```powershell
+git clone --filter=blob:none --sparse https://github.com/skydiscover-ai/skydiscover.git tmp/skydiscover_reference
+git -C tmp/skydiscover_reference checkout 0d932b690670a7e544388ad362e9876c8bd256a0
+git -C tmp/skydiscover_reference sparse-checkout set skydiscover/optimize
+```
+
+Use Python 3.13 with the benchmark's `gepa==0.1.4`, NumPy and PyArrow plus
+SkyDiscover's core imports (`openai`, `pyyaml`, `tqdm`, `python-dotenv`). Keep
+the separate DSPy environment separate; do not upgrade the frozen GEPA package.
+Code, template and dependency hashes are part of the experiment protocol.
+
+```powershell
+python -B tools/prompt_bench/test_evolution_pilot.py
+python -B tools/prompt_bench/evolution_pilot.py --stage prepare
+python -u -B tools/prompt_bench/evolution_pilot.py --stage all
+python -B tools/prompt_bench/evolution_pilot.py --stage audit
+```
+
+`prepare`, `report`, and `audit` make no model requests. `all`, `search`, and
+`evaluate` can make requests. Resume only the matching frozen protocol; never
+edit its executing source during a run. Results go to
+`output/evolution_pilot_2026-10-17`. The cache-only audit replays every search,
+checks every held-out prediction, and validates the frozen selections and
+persistent cap. The final report includes accuracy, macro-F1, paired OOD
+intervals, invalid outputs and search tokens. One seed cannot establish a
+general optimizer ranking, and these scores are not directly comparable with
+earlier pilots on different data.
+
+Upstream references: [GEPA](https://github.com/gepa-ai/gepa),
+[EvoPrompt paper](https://arxiv.org/abs/2309.08532), and
+[AdaEvolve paper](https://arxiv.org/abs/2602.20133).
+
+**Completed:** 2,226 requests, zero failures; 135 offline checks and the full
+cache audit passed. GEPA and EvoPrompt-lite retained the base (94.79% mean OOD).
+AdaEvolve reached 100% source selection but 94.27% OOD, an inconclusive -0.52 pp
+change, and used 2.56x as many final input tokens. Keep the base as default.
+See [findings](../../output/evolution_pilot_2026-10-17/findings.md) and
+[full report](../../output/evolution_pilot_2026-10-17/report.md).
+
 **Fresh improvement pilot (October 4):** `improvement_pilot.py` runs a separate,
 frozen experiment for training-example feedback, staged candidate evaluation,
 and independent source confirmation. Its default output is

@@ -9,7 +9,7 @@ remain available for explicitly requested research comparisons.
 
 ## Branch notes: `albert`
 
-Updated October 13, 2026. This section describes the implementation and saved experiment evidence on `albert`. The work focuses on trustworthy source-to-target evaluation, testing newer prompt optimizers, and reducing inference overhead. Implementation status and measured benefits are distinguished below. Local response caches and optional dependency environments are not included in Git.
+Updated October 17, 2026. This section describes the implementation and saved experiment evidence on `albert`. The work focuses on trustworthy source-to-target evaluation, testing newer prompt optimizers, and reducing inference overhead. Implementation status and measured benefits are distinguished below. Local response caches and optional dependency environments are not included in Git.
 
 ### Changes and implementations
 
@@ -38,6 +38,57 @@ checks (65 total). No new Gemma performance result is claimed.
 | Results and reproducibility | Preserve historical root-log entries, label simulated versus real-response results, and provide an offline replay that refuses new model requests. | [Root log](log.txt), [offline replay](tools/prompt_bench/replay_opro.py), [benchmark instructions](tools/prompt_bench/README.md) |
 
 The working tree also contains toy NLI examples and an entropy-regularized OPRO experiment. These have not established a real MultiNLI result or an accuracy benefit in the controlled sentiment pilot. The entropy wrapper's whitespace perturbations should not be interpreted as controlled high-temperature sampling.
+
+### GEPA, EvoPrompt and AdaEvolve comparison — October 17, 2026
+
+The [new pilot](tools/prompt_bench/evolution_pilot.py) compares official GEPA
+0.1.4, the existing repository EvoPrompt-lite, and a new AdaEvolve prompt
+adapter on `gemma4:31b-cloud`. EvoPrompt-lite is not the reference GA/DE
+implementation. AdaEvolve uses pinned SkyDiscover search components with a
+custom budgeted loop; this is not a full paper reproduction. See the
+[adapter](tools/prompt_bench/evolution_methods.py) and
+[reproduction instructions](tools/prompt_bench/README.md).
+
+One seed per method shares fresh source training/selection/confirmation/final
+sets of 64 examples each and 96 final examples per target domain. Every search
+allows 768 distinct prompt/example evaluations and 24 proposals; classification
+and proposal output caps are 16 and 2,048 tokens. Choices freeze before any
+held-out inference. Confirmation is diagnostic only, and ties retain the base.
+
+| Selected prompt | Final source | Amazon | Tweets | Mean OOD |
+| --- | ---: | ---: | ---: | ---: |
+| Base | 98.44% | 95.83% | 93.75% | 94.79% |
+| GEPA | 98.44% | 95.83% | 93.75% | 94.79% |
+| EvoPrompt-lite | 98.44% | 95.83% | 93.75% | 94.79% |
+| AdaEvolve adapter | 95.31% | 95.83% | 92.71% | 94.27% |
+
+**No OOD improvement was established; keep the base as default.** GEPA and
+EvoPrompt-lite selected the identical base and reuse its predictions. AdaEvolve
+improved selection from 63/64 to 64/64, but tied independent confirmation at
+61/64 and lost one net correct OOD example. Its OOD change is **-0.52 pp** with
+an exploratory paired 95% interval of **[-2.60, +1.04] pp**. This is consistent
+with selection overfitting, but one seed and a small sample cannot establish
+a general ranking or a reliable decline.
+
+Search input-plus-output tokens were **267,445 GEPA**, **26,976 EvoPrompt-lite**,
+and **102,763 AdaEvolve**, including logically charged cached evaluations.
+EvoPrompt-lite reached 24 proposals with only three distinct new candidates.
+AdaEvolve completed ten iterations across two islands; meta-guidance, migration
+and island spawning did not run. Its selected instruction grew from 11 to 113
+words, raising mean final input tokens from **80.75 to 206.75 (2.56x)**.
+
+The pilot used **2,226 model requests**, zero failed attempts, and 471,934
+returned tokens under the persistent 4,000-attempt cap. All final labels were
+valid. **135 offline checks and a complete cache replay passed**; the replay
+reconstructed all searches and held-out predictions with zero model calls.
+Exact text and eight-word-span exclusions cover 2,566 recoverable prior texts;
+they cannot guarantee semantic independence or absence from pretraining.
+These fresh percentages are not before/after comparisons with earlier pilots.
+See [findings](output/evolution_pilot_2026-10-17/findings.md),
+[results and uncertainty](output/evolution_pilot_2026-10-17/report.md),
+[macro-F1](output/evolution_pilot_2026-10-17/summary.json),
+[offline checks](output/evolution_pilot_2026-10-17/offline_tests.json), and
+[cache audit](output/evolution_pilot_2026-10-17/verification.json).
 
 ### Optimization-round experiment — October 13, 2026
 

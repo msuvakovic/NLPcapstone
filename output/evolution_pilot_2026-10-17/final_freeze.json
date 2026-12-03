@@ -1,0 +1,17 @@
+{
+  "protocol_hash": "a745800fc10accd8499af116e357503fd819c5be90da3f03a5a2f914c774ea1c",
+  "data_hash": "5b9b00992720f6d05560069cb904c8d5f6a2bb8e7c2420f85163dfe751ecdedb",
+  "data": {
+    "selections": {
+      "base": "Classify the sentiment of the following text as Positive or Negative.",
+      "gepa": "Classify the sentiment of the following text as Positive or Negative.",
+      "evoprompt": "Classify the sentiment of the following text as Positive or Negative.",
+      "adaevolve": "Act as an expert linguistic analyst specializing in sentiment detection. Your task is to classify the overarching sentiment of the provided text as either Positive or Negative.\n\nTo ensure accuracy, follow these analytical steps:\n1. Identify the primary subject and the author's ultimate stance toward it.\n2. Distinguish between descriptive criticism (which may be part of a positive review) and genuine negative sentiment.\n3. Evaluate the weight of modifiers and adjectives to determine if the overall tone is favorable or unfavorable, even in the presence of complex or paradoxical phrasing.\n4. Resolve any conflicting signals by prioritizing the final conclusion or the most emphatic descriptor.\n\nRespond with exactly one word: Positive or Negative."
+    },
+    "search_hashes": {
+      "gepa": "c132f6722301aaf769eaaaf5526b4baad33a6b518663d2d9db34b0b2fd6f8822",
+      "evoprompt": "795c9c5371d6c704bb6298b695a0f45c4ef2b89442f15415d2936622a63bab6f",
+      "adaevolve": "423ceaf366b90b8aa2fbf9c8aa9f828e3f5673cff18f4efc3d71f6269545368d"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "date": "2026-10-17",
+  "passed": true,
+  "total_tests": 135,
+  "network": "offline test backends; no model calls",
+  "suites": [
+    {
+      "source": "tools/prompt_bench/test_benchmark.py",
+      "tests": 15,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B tools/prompt_bench/test_benchmark.py",
+      "source_sha256": "3b3ea70ad8d61262260f24b5a8600ae840cd3467ed1e68c1c199876cebc7279a",
+      "log": "tmp/evolution-test_benchmark.py.txt",
+      "log_sha256": "5cf5c163af3da9788e78d205de367b53ef5bf6bec4466c971006f0f246279c99"
+    },
+    {
+      "source": "tools/prompt_bench/test_protocol.py",
+      "tests": 11,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B tools/prompt_bench/test_protocol.py",
+      "source_sha256": "09b42918344ff57aabf7a67bea907a8493ec4ab229f05078b0dc81bc95dc7bc1",
+      "log": "tmp/evolution-test_protocol.py.txt",
+      "log_sha256": "1b691c52ac796d0a447cda216f9250d6494b78efe7e7c4c6569b6b6bb9224804"
+    },
+    {
+      "source": "tools/prompt_bench/test_round_sweep.py",
+      "tests": 12,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B tools/prompt_bench/test_round_sweep.py",
+      "source_sha256": "34d4ceb42a8de39c4fb51212eab1554020d611ffbfd2a39e726d77e29322d089",
+      "log": "tmp/evolution-test_round_sweep.py.txt",
+      "log_sha256": "36548722cd9e035c7705c5d87bc4b136c99dca981df59e2127adc1ac4d01a125"
+    },
+    {
+      "source": "tools/prompt_bench/test_improvements.py",
+      "tests": 15,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B tools/prompt_bench/test_improvements.py",
+      "source_sha256": "3d5c3bd211bea7e2c2320995136467cf14ca3edbd4392ba5ac6adc476b948ad7",
+      "log": "tmp/evolution-test_improvements.py.txt",
+      "log_sha256": "dffd9cc54313f68de7d08e2964f1c69ca22e7f8811614da752f459af38c8d1c1"
+    },
+    {
+      "source": "tools/prompt_bench/test_analysis.py",
+      "tests": 2,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B tools/prompt_bench/test_analysis.py",
+      "source_sha256": "e7477cc87efc74ece6928839fc783d082f6d9a20ad503d5f0563451b18006af0",
+      "log": "tmp/evolution-test_analysis.py.txt",
+      "log_sha256": "39574ade21e53bfaa0b36d8add0b5ad0e69e2b15a3cf7f828fbd75b73163381b"
+    },
+    {
+      "source": "tools/prompt_bench/test_token_caps.py",
+      "tests": 3,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B tools/prompt_bench/test_token_caps.py",
+      "source_sha256": "a263ab2456d17c58b2a670e4f7050f72d5ee6383558d65808d0aac3e4d19227c",
+      "log": "tmp/evolution-test_token_caps.py.txt",
+      "log_sha256": "3759cee2e417c50fca65da9d571a97787f0a6a330557a226d9780e64bfa4d80d"
+    },
+    {
+      "source": "prompt_opt_harness/prompt_opt_harness/tests/test_data_isolation.py",
+      "tests": 10,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B prompt_opt_harness/prompt_opt_harness/tests/test_data_isolation.py",
+      "source_sha256": "8bae1c35812435e7fb91836d02ec644c738f4a885e4a0df7c34c8bebf2d806a8",
+      "log": "tmp/evolution-test_data_isolation.py.txt",
+      "log_sha256": "01b31ec3d4ce779a56d4c533d605a4d77a3cfb4ac86a159bda097779e38025ac"
+    },
+    {
+      "source": "prompt_opt_harness/prompt_opt_harness/tests/test_harness_reliability.py",
+      "tests": 21,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B prompt_opt_harness/prompt_opt_harness/tests/test_harness_reliability.py",
+      "source_sha256": "a92db893f9a9a8deb19d4f36e33765a5f8544aa628c8b17559f22878335a7f27",
+      "log": "tmp/evolution-test_harness_reliability.py.txt",
+      "log_sha256": "ccdd4783fb87d4d56f7f602d4ec1e823c1fb6bf42e40617ec87fa794d0b416bc"
+    },
+    {
+      "source": "prompt_opt_harness/prompt_opt_harness/tests/test_tasks_and_dro.py",
+      "tests": 8,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B prompt_opt_harness/prompt_opt_harness/tests/test_tasks_and_dro.py",
+      "source_sha256": "6a80ea1f867ec817edabea1d6c01b48735b0daae318a92cc6d482b9661b6a7ee",
+      "log": "tmp/evolution-test_tasks_and_dro.py.txt",
+      "log_sha256": "a53a521a26fc27ab669ca8674f7236a11d71ddb297bd8411a4b3afc74f3c9edd"
+    },
+    {
+      "source": "prompt_opt_harness/prompt_opt_harness/tests/smoke_test.py",
+      "tests": 5,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B prompt_opt_harness/prompt_opt_harness/tests/smoke_test.py",
+      "source_sha256": "aba2cc300d7c8ce45052cd9a74db6829e8b3eb823085e3c18b9f81a66e0bff93",
+      "log": "tmp/evolution-smoke_test.py.txt",
+      "log_sha256": "27c4328124b8bab65d40401839a1a9b094a93c1bfad4a4cd8e16cda677c57b93"
+    },
+    {
+      "source": "tools/prompt_bench/test_evolution_pilot.py",
+      "tests": 12,
+      "passed": true,
+      "command": "C:/Python313/python.exe -X utf8 -B tools/prompt_bench/test_evolution_pilot.py",
+      "source_sha256": "2c9fa4eda116c602e0c4b7eeffe46445b0ec6acb2fef7e39c9b4412902c81418",
+      "log": "tmp/evolution-tests.txt",
+      "log_sha256": "077eb7f3c91352fcd7a06740f380f54ac6ca126c686dd4efd73fbb795e68b7c1"
+    },
+    {
+      "source": "prompt_opt_harness/prompt_opt_harness/tests/test_dspy_adapters.py",
+      "tests": 21,
+      "passed": true,
+      "command": "tmp/dspy_validation_env/Scripts/python.exe -X utf8 -B prompt_opt_harness/prompt_opt_harness/tests/test_dspy_adapters.py",
+      "source_sha256": "3f14e50c630ea6b33db66d6f1e6685a3d8affdaac30cf6af1cacdc42b0ad4186",
+      "log": "tmp/evolution-dspy-validation.txt",
+      "log_sha256": "a384336b0e0366e221367e3e11137443c8fe76e20a4a92bffd6f698bf03736c7"
+    }
+  ]
+}

@@ -173,23 +173,25 @@ class LLMBackend(abc.ABC):
                 raise
             elapsed = time.perf_counter() - start
             # Attach model hint to stats for better token counting (best-effort)
-            if hasattr(self, "model"):
-                model_hint = getattr(self, "model")
-                # map known provider model names to a tokenizer encoding when appropriate
-                MODEL_TOKENIZER_HINTS = {
-                    "gemma": "cl100k_base",
-                    "ollama": "cl100k_base",
-                    "gpt": None,
-                }
-                if isinstance(model_hint, str):
-                    low = model_hint.lower()
-                    for key, hint in MODEL_TOKENIZER_HINTS.items():
-                        if key in low:
-                            model_hint = hint or model_hint
-                            break
-            setattr(self.stats, "_model_for_token_count", model_hint if 'model_hint' in locals() else None)
+            model_hint = getattr(self, "model", None)
+            if isinstance(model_hint, str) and any(
+                name in model_hint.lower() for name in ("gemma", "ollama")
+            ):
+                model_hint = "cl100k_base"
+            self.stats._model_for_token_count = model_hint
             self._record_attempt(prompt, response, elapsed)
             return response
+
+
+def _generate_chat_completion(backend, prompt: str) -> str:
+    """Send the shared request format for OpenAI-compatible endpoints."""
+    response = backend.client.chat.completions.create(
+        model=backend.model,
+        messages=[{"role": "user", "content": prompt}],
+        temperature=backend.temperature,
+        **({'max_tokens': backend.max_tokens} if backend.max_tokens is not None else {}),
+    )
+    return response.choices[0].message.content or ""
 
 
 class OpenAIBackend(LLMBackend):
@@ -202,13 +204,7 @@ class OpenAIBackend(LLMBackend):
         self.max_tokens = max_tokens
 
     def _generate(self, prompt: str) -> str:
-        resp = self.client.chat.completions.create(
-            model=self.model,
-            messages=[{"role": "user", "content": prompt}],
-            temperature=self.temperature,
-            **({'max_tokens': self.max_tokens} if self.max_tokens is not None else {}),
-        )
-        return resp.choices[0].message.content or ""
+        return _generate_chat_completion(self, prompt)
 
 
 class OpenAICompatibleBackend(LLMBackend):
@@ -226,13 +222,7 @@ class OpenAICompatibleBackend(LLMBackend):
         self.max_tokens = max_tokens
 
     def _generate(self, prompt: str) -> str:
-        resp = self.client.chat.completions.create(
-            model=self.model,
-            messages=[{"role": "user", "content": prompt}],
-            temperature=self.temperature,
-            **({'max_tokens': self.max_tokens} if self.max_tokens is not None else {}),
-        )
-        return resp.choices[0].message.content or ""
+        return _generate_chat_completion(self, prompt)
 
 
 class GroqBackend(OpenAICompatibleBackend):
@@ -329,7 +319,11 @@ class MockBackend(LLMBackend):
         prob_correct = min(prob_correct, 0.97)
 
         correct = _pseudo_random(f"{text}::{full_prompt}") < prob_correct
-        return label if correct else (("Negative" if label == "Positive" else "Positive") if label in ["Positive", "Negative"] else ("Contradiction" if label == "Entailment" else "Entailment"))
+        if correct:
+            return label
+        if label in ("Positive", "Negative"):
+            return "Negative" if label == "Positive" else "Positive"
+        return "Contradiction" if label == "Entailment" else "Entailment"
 
     def _propose_instruction(self, meta_prompt: str) -> str:
         referenced = _FRAGMENT_SOURCE_RE.findall(meta_prompt)

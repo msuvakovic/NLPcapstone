@@ -1,0 +1,13 @@
+{
+  "protocol_hash": "a745800fc10accd8499af116e357503fd819c5be90da3f03a5a2f914c774ea1c",
+  "attempted_requests": 2226,
+  "cap": 4000,
+  "last_session": {
+    "actual_calls": 2226,
+    "failed_attempts": 0,
+    "cache_hits": 256,
+    "input_tokens": 460616,
+    "output_tokens": 11318,
+    "request_seconds": 5770.356654399795
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "protocol_hash": "a745800fc10accd8499af116e357503fd819c5be90da3f03a5a2f914c774ea1c",
+  "model_calls": 0,
+  "attempted_requests": 2226,
+  "cached_responses": 2226,
+  "input_tokens": 460616,
+  "output_tokens": 11318,
+  "returned_models": [
+    "gemma4:31b"
+  ],
+  "checks": "all three searches and held-out predictions replayed; frozen selections, report and cap validated"
+}

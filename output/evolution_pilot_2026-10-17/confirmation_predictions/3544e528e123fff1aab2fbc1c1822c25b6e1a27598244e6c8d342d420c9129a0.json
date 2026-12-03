@@ -1,0 +1,1161 @@
+{
+  "protocol_hash": "a745800fc10accd8499af116e357503fd819c5be90da3f03a5a2f914c774ea1c",
+  "data_hash": "b8be108b963f016f92f41d4f33d211f846770eba900169cebb9a1afd3fbd8d25",
+  "data": {
+    "instruction": "Classify the sentiment of the following text as Positive or Negative.",
+    "predictions": [
+      {
+        "id": "sst2:evolution:confirmation:11787",
+        "text": "wilco is a phenomenal band with such an engrossing story that will capture the minds and hearts of many .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 2,
+          "total_tokens": 64,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:8013",
+        "text": "schepisi , aided by a cast that seems to include every top-notch british actor who did not appear in gosford park ( as well as one , ms. mirren , who did ) , has succeeded beyond all expectation .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 87,
+          "completion_tokens": 2,
+          "total_tokens": 89,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:54958",
+        "text": "an incredibly thoughtful , deeply meditative picture that neatly and effectively captures the debilitating grief felt in the immediate aftermath of the terrorist attacks .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 65,
+          "completion_tokens": 2,
+          "total_tokens": 67,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:40478",
+        "text": "more dutiful than enchanting ... terribly episodic and lacking the spark of imagination that might have made it an exhilarating treat .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 2,
+          "total_tokens": 64,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:14114",
+        "text": "it leers , offering next to little insight into its intriguing subject .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 54,
+          "completion_tokens": 2,
+          "total_tokens": 56,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:48227",
+        "text": "jagger , stoppard and director michael apted ... deliver a riveting and surprisingly romantic ride .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 59,
+          "completion_tokens": 2,
+          "total_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:65761",
+        "text": "this is a stunning film , a one-of-a-kind tour de force .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 58,
+          "completion_tokens": 2,
+          "total_tokens": 60,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:14587",
+        "text": "suffers from two fatal ailments -- a dearth of vitality and a story that 's shapeless and uninflected .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 2,
+          "total_tokens": 65,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:22610",
+        "text": "implicitly acknowledges and celebrates the glorious chicanery and self-delusion of this most american of businesses",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 60,
+          "completion_tokens": 2,
+          "total_tokens": 62,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:2177",
+        "text": "judging by those standards , ` scratch ' is a pretty decent little documentary .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 55,
+          "completion_tokens": 2,
+          "total_tokens": 57,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:35092",
+        "text": "one problem with the movie , directed by joel schumacher , is that it jams too many prefabricated story elements into the running time .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 68,
+          "completion_tokens": 2,
+          "total_tokens": 70,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:20848",
+        "text": "in spite of all that he 's witnessed , remains surprisingly idealistic",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 53,
+          "completion_tokens": 2,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:2826",
+        "text": "is actually dying a slow death , if the poor quality of pokemon 4 ever is any indication .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 60,
+          "completion_tokens": 2,
+          "total_tokens": 62,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:46678",
+        "text": "see a movie that embraces its old-fashioned themes and in the process comes out looking like something wholly original",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 61,
+          "completion_tokens": 2,
+          "total_tokens": 63,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:62505",
+        "text": "the most amazing super-sized dosage of goofball stunts any `` jackass '' fan",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 57,
+          "completion_tokens": 2,
+          "total_tokens": 59,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:31504",
+        "text": "no matter how much he runs around and acts like a doofus , accepting a 50-year-old in the role is creepy in a michael jackson sort of way .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 78,
+          "completion_tokens": 2,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:25458",
+        "text": "godard can still be smarter than any 50 other filmmakers still at work .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 57,
+          "completion_tokens": 2,
+          "total_tokens": 59,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:29680",
+        "text": "because of the ideal casting of the masterful british actor ian holm",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 53,
+          "completion_tokens": 2,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:21939",
+        "text": "not only better than its predecessor , it may rate as the most magical and most fun family fare of this or any recent holiday season .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 67,
+          "completion_tokens": 2,
+          "total_tokens": 69,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:3911",
+        "text": "it is different from others in its genre in that it is does not rely on dumb gags , anatomical humor , or character cliches ; it primarily relies on character to tell its story",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 77,
+          "completion_tokens": 2,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:37332",
+        "text": "sure to make a clear point -- even if it seeks to rely on an ambiguous presentation",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 57,
+          "completion_tokens": 2,
+          "total_tokens": 59,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:44572",
+        "text": "it 's also not smart or barbed enough for older viewers -- not everyone thinks poo-poo jokes are ` edgy . '",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 66,
+          "completion_tokens": 2,
+          "total_tokens": 68,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:4727",
+        "text": "might try paying less attention to the miniseries and more attention to the film it is about .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 59,
+          "completion_tokens": 2,
+          "total_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:9971",
+        "text": "director nancy savoca 's no-frills record of a show forged in still-raw emotions captures the unsettled tenor of that post 9-11 period far better than a more measured or polished production ever could .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 86,
+          "completion_tokens": 2,
+          "total_tokens": 88,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:36942",
+        "text": "serves as a workable primer for the region 's recent history , and would make a terrific 10th-grade learning tool",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 66,
+          "completion_tokens": 2,
+          "total_tokens": 68,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:61504",
+        "text": "would count for very little if the movie were n't as beautifully shaped and as delicately calibrated in tone as it is",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 64,
+          "completion_tokens": 2,
+          "total_tokens": 66,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:49381",
+        "text": "has a feel for the character at all stages of her life",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 52,
+          "completion_tokens": 2,
+          "total_tokens": 54,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:56865",
+        "text": "evokes the frustration , the awkwardness and the euphoria of growing up",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 53,
+          "completion_tokens": 2,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:55433",
+        "text": "was influenced by some of the filmmakers who have directed him , especially the coen brothers and steven soderbergh",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 2,
+          "total_tokens": 65,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:63858",
+        "text": "all the movie 's narrative gymnastics ca n't disguise the fact that it 's inauthentic at its core and that its story just is n't worth telling .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 75,
+          "completion_tokens": 2,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:3749",
+        "text": "enters a realm where few non-porn films venture , and comes across as darkly funny , energetic , and surprisingly gentle .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 64,
+          "completion_tokens": 2,
+          "total_tokens": 66,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:53986",
+        "text": "this is n't exactly profound cinema , but it 's good-natured and sometimes quite funny .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 61,
+          "completion_tokens": 2,
+          "total_tokens": 63,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:30164",
+        "text": "before it collapses into exactly the kind of buddy cop comedy it set out to lampoon , anyway .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 60,
+          "completion_tokens": 2,
+          "total_tokens": 62,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:54733",
+        "text": "that contains some hefty thematic material on time , death , eternity , and what",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 55,
+          "completion_tokens": 2,
+          "total_tokens": 57,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:34019",
+        "text": "'s the element of condescension , as the filmmakers look down on their working-class subjects from their lofty perch , that finally makes sex with strangers , which opens today in the new york metropolitan area , so distasteful .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 85,
+          "completion_tokens": 2,
+          "total_tokens": 87,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:42105",
+        "text": "feel like the movie 's various victimized audience members after a while",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 54,
+          "completion_tokens": 2,
+          "total_tokens": 56,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:29595",
+        "text": "worth a look by those on both sides of the issues , if only for the perspective it offers , one the public rarely sees .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 66,
+          "completion_tokens": 2,
+          "total_tokens": 68,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:61699",
+        "text": "to a mix of the shining , the thing , and any naked teenagers horror flick",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 56,
+          "completion_tokens": 2,
+          "total_tokens": 58,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:2181",
+        "text": "avoid the ghetto of sentimental chick-flicks by treating female follies with a satirical style",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 0,
+        "usage": {
+          "prompt_tokens": 58,
+          "completion_tokens": 2,
+          "total_tokens": 60,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:23929",
+        "text": "ability to right itself precisely when you think it 's in danger of going wrong",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 56,
+          "completion_tokens": 2,
+          "total_tokens": 58,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:63169",
+        "text": "it 's not helpful to listen to extremist name-calling , regardless of whether you think kissinger was a calculating fiend or just a slippery self-promoter .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 74,
+          "completion_tokens": 2,
+          "total_tokens": 76,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:56824",
+        "text": "contribute to a mood that 's sustained through the surprisingly somber conclusion .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 55,
+          "completion_tokens": 2,
+          "total_tokens": 57,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:40446",
+        "text": "contains the humor , characterization , poignancy , and intelligence of a bad sitcom",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 57,
+          "completion_tokens": 2,
+          "total_tokens": 59,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:27100",
+        "text": "there 's undeniable enjoyment to be had from films crammed with movie references ,",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 55,
+          "completion_tokens": 2,
+          "total_tokens": 57,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:53246",
+        "text": "is so different from the apple and so striking that it can only encourage us to see samira makhmalbaf as a very distinctive sensibility , working to develop her own film language with conspicuous success .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 80,
+          "completion_tokens": 2,
+          "total_tokens": 82,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:28177",
+        "text": "the success of undercover brother is found in its ability to spoof both black and white stereotypes equally .",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 59,
+          "completion_tokens": 2,
+          "total_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:53487",
+        "text": "'s a sadistic bike flick that would have made vittorio de sica proud",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 56,
+          "completion_tokens": 2,
+          "total_tokens": 58,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:39355",
+        "text": "although olivier assayas ' elegantly appointed period drama seems , at times , padded with incident in the way of a too-conscientious adaptation",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 69,
+          "completion_tokens": 2,
+          "total_tokens": 71,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:43616",
+        "text": "a compassionate , moving portrait of an american ( and an america ) always reaching for something just outside his grasp",
+        "label": "Positive",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Positive",
+        "raw": "Positive",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 61,
+          "completion_tokens": 2,
+          "total_tokens": 63,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:31584",
+        "text": "must have read ` seeking anyone with acting ambition but no sense of pride or shame . '",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 58,
+          "completion_tokens": 2,
+          "total_tokens": 60,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:41573",
+        "text": "covers huge , heavy topics in a bland , surfacey way that does n't offer any insight into why , for instance , good things happen to bad people",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 72,
+          "completion_tokens": 2,
+          "total_tokens": 74,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:63510",
+        "text": "there would be a toss-up between presiding over the end of cinema as we know it and another night of delightful hand shadows .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 66,
+          "completion_tokens": 2,
+          "total_tokens": 68,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:28321",
+        "text": "all three descriptions suit evelyn , a besotted and obvious drama that tells us nothing new .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 60,
+          "completion_tokens": 2,
+          "total_tokens": 62,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:36868",
+        "text": "us to endure every plot contrivance that the cliché-riddled genre can offer",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 58,
+          "completion_tokens": 2,
+          "total_tokens": 60,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:51977",
+        "text": "as bad as you think , and worse than you can imagine",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 52,
+          "completion_tokens": 2,
+          "total_tokens": 54,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:50935",
+        "text": "i have a confession to make : i did n't particularly like e.t. the first time i saw it as a young boy .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 69,
+          "completion_tokens": 2,
+          "total_tokens": 71,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:49307",
+        "text": "directed and suffers from the addition of a wholly unnecessary pre-credit sequence designed to give some of the characters a ` back story",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 65,
+          "completion_tokens": 2,
+          "total_tokens": 67,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:12129",
+        "text": "loses its sense of humor in a vat of failed jokes , twitchy acting , and general boorishness .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 2,
+          "total_tokens": 65,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:8350",
+        "text": "well , jason 's gone to manhattan and hell , i guess a space station in the year 2455 can be crossed off the list of ideas for the inevitable future sequels ( hey , do n't shoot the messenger ) .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 91,
+          "completion_tokens": 2,
+          "total_tokens": 93,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:3623",
+        "text": "aimless as an old pickup skidding completely out of control on a long patch of black ice",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 59,
+          "completion_tokens": 2,
+          "total_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:46517",
+        "text": "is absolutely and completely ridiculous and an insult to every family whose mother has suffered through the horrible pains of a death by cancer",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 64,
+          "completion_tokens": 2,
+          "total_tokens": 66,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:63995",
+        "text": "lazy filmmaking , with the director taking a hands-off approach when he should have shaped the story to show us why it 's compelling .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 68,
+          "completion_tokens": 2,
+          "total_tokens": 70,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:51158",
+        "text": "it concentrates far too much on the awkward interplay and utter lack of chemistry between chan and hewitt .",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 61,
+          "completion_tokens": 2,
+          "total_tokens": 63,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "id": "sst2:evolution:confirmation:15937",
+        "text": "of the most frantic , virulent and foul-natured christmas season pics ever delivered by a hollywood studio",
+        "label": "Negative",
+        "domain": "sst2",
+        "split": "confirmation",
+        "prediction": "Negative",
+        "raw": "Negative",
+        "correct": 1,
+        "usage": {
+          "prompt_tokens": 59,
+          "completion_tokens": 2,
+          "total_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    ]
+  }
+}

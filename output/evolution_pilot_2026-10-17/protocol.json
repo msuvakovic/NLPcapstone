@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "experiment": "gepa-evoprompt-adaevolve-pilot",
+  "model": "gemma4:31b-cloud",
+  "endpoint": "http://localhost:11434/v1",
+  "workers": 4,
+  "seed": 0,
+  "methods": [
+    "gepa",
+    "evoprompt",
+    "adaevolve"
+  ],
+  "max_persistent_attempts": 4000,
+  "evaluation_cap": 768,
+  "proposal_cap": 24,
+  "sizes": {
+    "train": 64,
+    "validation": 64,
+    "confirmation": 64,
+    "source_test": 64,
+    "amazon_test": 96,
+    "tweets_test": 96
+  },
+  "split_hash": "a35855ec7776c62906182064142bc356b7239de1e66c2cc8a025e1873d51d0da",
+  "exclusion_hash": "e621c482ef6f2b3df4e6e1c11e7ce8d7449755c4bf9aa206ad99e32acd77c737",
+  "classification": {
+    "temperature": 0.0,
+    "seed": 12345,
+    "max_tokens": 16
+  },
+  "proposal": {
+    "temperature": 0.7,
+    "seed": "1000*search_seed+proposal_number",
+    "max_tokens": 2048
+  },
+  "selection": "full source selection accuracy; ties prefer base, then shorter, then first",
+  "confirmation": "diagnostic only; no changes to winners or defaults",
+  "data_access": "source training/selection only during search; all winners frozen before heldout access",
+  "python": "3.13.3",
+  "numpy": "2.3.4",
+  "dependencies": {
+    "gepa_version": "0.1.4",
+    "gepa_code_hash": "8048e385b7a4cf383a5cd57da5975fbc4e531cb9d564442994ad073e34ba74f9",
+    "skydiscover_commit": "0d932b690670a7e544388ad362e9876c8bd256a0",
+    "skydiscover_code_and_templates_hash": "107fe0c576086b19ecb7758efc8de6d1a959ec2aca874e89d6307315ec30b7ac"
+  },
+  "code": {
+    "tools/prompt_bench/core.py": "d28c5f5bae3ea06ac621651b7df309dbf43c91ec2fa9d6ab0de7813c7d426103",
+    "tools/prompt_bench/data.py": "20962442fb0c530ec0e170cf404638644943e0d3807da500ea4065c273af145e",
+    "tools/prompt_bench/protocol.py": "d6b2029914a0cf581fe489e5b2806651f219cf680e3f03daaa531738485be815",
+    "tools/prompt_bench/fresh_data.py": "69e2932f10dd82bb5b48a82e6f26bf50ea20d08b9185f82e33056c8b0ed8769f",
+    "tools/prompt_bench/round_data.py": "5188fe3134318f2cd6a19a270516e2c71eb998a313cd336e43b77b569f81e992",
+    "tools/prompt_bench/round_sweep.py": "937b19139c2cc1ba44f8ad6767afc6aa5ed2f87a282aa7a3b21944a99a71127d",
+    "tools/prompt_bench/adaptive_search.py": "41d5331cedba976661c8ccee6f359158745e5ec3ada674b8aea0ba4e78c2e52f",
+    "tools/prompt_bench/improvement_pilot.py": "a915d69e11ab3b65df0db8b67fc54e5bc9dce15d084326b6bcf69a9a8e9c5acb",
+    "tools/prompt_bench/methods.py": "a6c2414690cba0dace38c30884c8f173db0e817f4ff27b9382c5811d374aaf12",
+    "tools/prompt_bench/evolution_data.py": "283b9c5218b1b381465b1ed15e62d02ebc057adf2b8a34112de041ba95b9d34a",
+    "tools/prompt_bench/evolution_methods.py": "a73b4297cbbcc56a5adef5d9d9426cd9c7121ca7bc4026fb5cbaef52352186a4",
+    "tools/prompt_bench/evolution_pilot.py": "0da7cc6fa1bc52e677d6de8304aa6a96af8af1f2d05e46d7c4faadba48eeeda0",
+    "prompt_opt_harness/prompt_opt_harness/prompt_opt_harness/optimizers/base.py": "bae0eb0f38bebe3bc7403729e0573180e045a9b232a7452b89d30bb8ad72104f",
+    "prompt_opt_harness/prompt_opt_harness/prompt_opt_harness/optimizers/evoprompt.py": "03e83eeedce59c02e707ea57d0ff0f5152b7ff87f5cab69daef11ca07b05fba5",
+    "prompt_opt_harness/prompt_opt_harness/prompt_opt_harness/prompts.py": "fe564aabf20b046a00299495c80d417ea483f6fc418a9f3859ddd0eacddf6369"
+  }
+}

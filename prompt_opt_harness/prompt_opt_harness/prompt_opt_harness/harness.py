@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field, asdict
+from dataclasses import dataclass, field, fields, asdict
 from typing import Callable, Dict, List, Tuple, Type, Optional
 
 from .datasets import Dataset
@@ -66,35 +66,13 @@ class RunResult:
     backoff_time: float = 0.0
     
     def to_dict(self) -> Dict:
-        return {
-            "name": self.name,
-            "best_instruction": self.best_instruction,
-            "dev_score": self.dev_score,
-            "source_test_acc": self.source_test_acc,
-            "ood_accs": self.ood_accs,
-            "ood_gap": self.ood_gap,
-            "worst_case_acc": self.worst_case_acc,
-            "variance": self.variance,
-            "api_calls": self.api_calls,
-            "wall_time": self.wall_time,
-            "prompt_chars": self.prompt_chars,
-            "prompt_words": self.prompt_words,
-            "input_tokens": self.input_tokens,
-            "output_tokens": self.output_tokens,
-            "candidate_pool": [{"instruction": i, "dev_score": s} for i, s in self.candidate_pool],
-            "per_call_traces": self.per_call_traces,
-            "latency": self.latency,
-            "tokenizer": self.tokenizer,
-            "evaluation_protocol": self.evaluation_protocol,
-            "scoring_protocol": self.scoring_protocol,
-            "task_spec": self.task_spec,
-            "optimizer_metadata": self.optimizer_metadata,
-            "search_api_calls": self.search_api_calls,
-            "evaluation_api_calls": self.evaluation_api_calls,
-            "failed_attempts": self.failed_attempts,
-            "unknown_usage_attempts": self.unknown_usage_attempts,
-            "backoff_time": self.backoff_time,
-        }
+        # Preserve shallow values and the existing candidate-pool JSON format.
+        result = {item.name: getattr(self, item.name) for item in fields(RunResult)}
+        result["candidate_pool"] = [
+            {"instruction": instruction, "dev_score": score}
+            for instruction, score in self.candidate_pool
+        ]
+        return result
 
 
 def run_experiment(
